@@ -1,0 +1,41 @@
+{
+  "preloadScripts": [
+    "https://utils.marifyt.com/scripts/config.js"
+  ],
+  "stylesheets": [
+    "https://utils.marifyt.com/css/config.css",
+    "https://utils.marifyt.com/css/devModal.css"
+  ],
+  "icons": {
+    "search": "https://utils.marifyt.com/icons/search2.png",
+    "settings": "https://utils.marifyt.com/icons/settings2.png",
+    "grid": "https://utils.marifyt.com/icons/grid.png",
+    "account": "https://utils.marifyt.com/icons/account2.png",
+    "close": "https://utils.marifyt.com/icons/close3.png",
+    "dark": "https://utils.marifyt.com/icons/dark.png",
+    "mid": "https://utils.marifyt.com/icons/mid.png",
+    "light": "https://utils.marifyt.com/icons/light.png",
+    "arrowDown": "https://utils.marifyt.com/icons/arrow-down.png",
+    "tick": "https://utils.marifyt.com/icons/tick2.png",
+    "x": "https://utils.marifyt.com/icons/x.png",
+    "temporary": "https://utils.marifyt.com/icons/temporary.png",
+    "info": "https://utils.marifyt.com/api/assets?image=%2Ficons%2Finfo.png&color=505050",
+    "edit": "https://utils.marifyt.com/api/assets?image=%2Ficons%2Fedit3.png&color=505050",
+    "hatGlasses": "https://utils.marifyt.com/api/assets?image=%2Ficons%2Fhat-glasses.png&color=505050",
+    "key": "https://utils.marifyt.com/api/assets?image=%2Ficons%2Fkey.png&color=505050",
+    "badge": "https://utils.marifyt.com/api/assets?image=%2Ficons%2Fbadge.png&color=505050",
+    "suitcase": "https://utils.marifyt.com/api/assets?image=%2Ficons%2Fsuitcase.png&color=505050",
+    "email": "https://utils.marifyt.com/api/assets?image=%2Ficons%2Femail.png&color=505050",
+    "caret": "https://utils.marifyt.com/api/assets?image=%2Ficons%2Fcaret2.png&color=333333"
+  },
+  "logos": {
+    "marifyt": "https://utils.marifyt.com/logos/marifyt.png"
+  },
+  "apiEndpoints": {
+    "assets": "https://utils.marifyt.com/api/assets",
+    "products": "https://utils.marifyt.com/json/products.json",
+    "creditModalLinks": "https://utils.marifyt.com/json/creditModalLinks.json",
+    "email": "https://utils.marifyt.com/text/email.txt",
+    "companyEmail": "https://utils.marifyt.com/text/companyEmail.txt"
+  }
+}

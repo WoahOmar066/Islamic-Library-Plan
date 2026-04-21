@@ -1,0 +1,5010 @@
+{
+  "imam-bukhari": {
+    "full-name": "Muhammad ibn Ismail al-Bukhari",
+    "arabic-short-name": "البخاري",
+    "arabic-full-name": "أبو عبد الله محمد بن إسماعيل البخاري",
+    "died": "256 AH / 870 CE",
+    "works": [
+      {
+        "title": "Al-Jami' al-Sahih",
+        "size": 10
+      },
+      {
+        "title": "Al-Tarikh al-Kabir",
+        "size": 8
+      },
+      {
+        "title": "Al-Tarikh al-Awsat",
+        "size": 4
+      },
+      {
+        "title": "Al-Tarikh al-Saghir",
+        "size": 2
+      },
+      {
+        "title": "Al-Du'afa al-Saghir",
+        "size": 1
+      },
+      {
+        "title": "Khalq Af'al al-'Ibad",
+        "size": 1
+      },
+      {
+        "title": "Al-Adab al-Mufrad",
+        "size": 2
+      },
+      {
+        "title": "Raf' al-Yadayn fi al-Salah",
+        "size": 0.5
+      },
+      {
+        "title": "Juz' al-Qira'ah Khalf al-Imam",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Ashribah",
+        "size": 0.5
+      },
+      {
+        "title": "Birr al-Walidayn",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Wuhdan",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Hibah",
+        "size": 0.3
+      },
+      {
+        "title": "Asami al-Sahabah",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Kuna",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Du'afa al-Kabir",
+        "size": 1
+      },
+      {
+        "title": "Al-Fawa'id",
+        "size": 0.5
+      }
+    ]
+  },
+  "imam-muslim": {
+    "full-name": "Muslim ibn al-Hajjaj al-Naysaburi",
+    "arabic-short-name": "مسلم",
+    "arabic-full-name": "أبو الحسين مسلم بن الحجاج النيسابوري",
+    "died": "261 AH / 875 CE",
+    "works": [
+      {
+        "title": "Al-Musnad al-Sahih",
+        "size": 8
+      },
+      {
+        "title": "Al-Kuna wa al-Asma'",
+        "size": 3
+      },
+      {
+        "title": "Al-Tabaqat",
+        "size": 2
+      },
+      {
+        "title": "Al-Tamyiz",
+        "size": 1
+      },
+      {
+        "title": "Al-'Ilal",
+        "size": 1
+      },
+      {
+        "title": "Al-Munfaridun",
+        "size": 0.5
+      },
+      {
+        "title": "Su'alat Ahmad ibn Hanbal",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Wuhdan",
+        "size": 0.3
+      },
+      {
+        "title": "Awham al-Muhaddithin",
+        "size": 0.5
+      },
+      {
+        "title": "Rijal 'Urwah ibn al-Zubayr",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Afrad",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Musnad al-Kabir 'ala al-Rijal (extant portion)",
+        "size": 2
+      },
+      {
+        "title": "Kitab al-Muhadrameen",
+        "size": 0.3
+      }
+    ]
+  },
+  "at-tirmidhi": {
+    "full-name": "Muhammad ibn 'Isa al-Tirmidhi",
+    "arabic-short-name": "الترمذي",
+    "arabic-full-name": "أبو عيسى محمد بن عيسى الترمذي",
+    "died": "279 AH / 892 CE",
+    "works": [
+      {
+        "title": "Al-Jami'",
+        "size": 6
+      },
+      {
+        "title": "Al-'Ilal al-Kabir",
+        "size": 2
+      },
+      {
+        "title": "Al-'Ilal al-Saghir",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Shama'il al-Muhammadiyyah",
+        "size": 1
+      },
+      {
+        "title": "Al-Tarikh",
+        "size": 1
+      },
+      {
+        "title": "Asma' al-Sahabah",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Zuhd",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Mawaqit",
+        "size": 0.5
+      }
+    ]
+  },
+  "abu-dawud": {
+    "full-name": "Sulayman ibn al-Ash'ath al-Azdi (Abu Dawud)",
+    "arabic-short-name": "أبو داود",
+    "arabic-full-name": "أبو داود سليمان بن الأشعث الأزدي",
+    "died": "275 AH / 889 CE",
+    "works": [
+      {
+        "title": "Al-Sunan",
+        "size": 7
+      },
+      {
+        "title": "Al-Marasil",
+        "size": 1
+      },
+      {
+        "title": "Al-Zuhd",
+        "size": 1
+      },
+      {
+        "title": "Risalah ila Ahl Makkah fi Wasf al-Sunan",
+        "size": 0.2
+      },
+      {
+        "title": "Masa'il al-Imam Ahmad",
+        "size": 2
+      },
+      {
+        "title": "Al-Ba'th wa al-Nushur",
+        "size": 0.5
+      },
+      {
+        "title": "Fadail al-Ansar",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Nasikh wa al-Mansukh",
+        "size": 0.5
+      },
+      {
+        "title": "Dala'il al-Nubuwwah",
+        "size": 1
+      },
+      {
+        "title": "Al-Qadar",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Masahif",
+        "size": 0.5
+      },
+      {
+        "title": "Masa'il al-Imam Ahmad (Su'alat Abu Dawud, second recension)",
+        "size": 1
+      }
+    ]
+  },
+  "ibn-majah": {
+    "full-name": "Muhammad ibn Yazid ibn Majah al-Qazwini",
+    "arabic-short-name": "ابن ماجه",
+    "arabic-full-name": "أبو عبد الله محمد بن يزيد بن ماجه القزويني",
+    "died": "273 AH / 887 CE",
+    "works": [
+      {
+        "title": "Al-Sunan",
+        "size": 6
+      }
+    ]
+  },
+  "an-nasai": {
+    "full-name": "Ahmad ibn Shu'ayb al-Nasa'i",
+    "arabic-short-name": "النسائي",
+    "arabic-full-name": "أبو عبد الرحمن أحمد بن شعيب النسائي",
+    "died": "303 AH / 915 CE",
+    "works": [
+      {
+        "title": "Al-Sunan al-Kubra",
+        "size": 10
+      },
+      {
+        "title": "Al-Mujtaba",
+        "size": 5
+      },
+      {
+        "title": "Fadail al-Sahabah",
+        "size": 1
+      },
+      {
+        "title": "Khasais Amir al-Mu'minin Ali",
+        "size": 1
+      },
+      {
+        "title": "Al-Du'afa wa al-Matrukin",
+        "size": 1
+      },
+      {
+        "title": "Al-Jarh wa al-Ta'dil",
+        "size": 0.5
+      },
+      {
+        "title": "Kitab al-Ig'rab fi al-Jadal",
+        "size": 0.3
+      },
+      {
+        "title": "Asma' al-Fuqaha'",
+        "size": 0.3
+      },
+      {
+        "title": "Amil al-Yawm wa al-Laylah",
+        "size": 1
+      },
+      {
+        "title": "Al-Manasakah",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Isti'adhah",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Majruhin",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Kuna wa al-Asma'",
+        "size": 0.5
+      }
+    ]
+  },
+  "ad-darimi": {
+    "full-name": "Abdullah ibn Abd al-Rahman al-Darimi",
+    "arabic-short-name": "الدارمي",
+    "arabic-full-name": "أبو محمد عبد الله بن عبد الرحمن الدارمي",
+    "died": "255 AH / 869 CE",
+    "works": [
+      {
+        "title": "Al-Musnad",
+        "size": 5
+      },
+      {
+        "title": "Al-Radd 'ala al-Jahmiyyah",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Radd 'ala Bishr al-Mirrisi",
+        "size": 0.5
+      }
+    ]
+  },
+  "al-bayhaqi": {
+    "full-name": "Ahmad ibn al-Husayn al-Bayhaqi",
+    "arabic-short-name": "البيهقي",
+    "arabic-full-name": "أبو بكر أحمد بن الحسين البيهقي",
+    "died": "458 AH / 1066 CE",
+    "works": [
+      {
+        "title": "Al-Sunan al-Kubra",
+        "size": 20
+      },
+      {
+        "title": "Shu'ab al-Iman",
+        "size": 14
+      },
+      {
+        "title": "Al-Asma' wa al-Sifat",
+        "size": 4
+      },
+      {
+        "title": "Al-I'tiqad",
+        "size": 1
+      },
+      {
+        "title": "Dala'il al-Nubuwwah",
+        "size": 8
+      },
+      {
+        "title": "Al-Sunan al-Saghir",
+        "size": 3
+      },
+      {
+        "title": "Ma'rifat al-Sunan wa al-Athar",
+        "size": 6
+      },
+      {
+        "title": "Al-Mabsut",
+        "size": 4
+      },
+      {
+        "title": "Al-Khilafiyyat",
+        "size": 4
+      },
+      {
+        "title": "Al-Madkhal ila al-Sunan al-Kubra",
+        "size": 1
+      },
+      {
+        "title": "Manaqib al-Shafi'i",
+        "size": 3
+      },
+      {
+        "title": "Al-Zuhd al-Kabir",
+        "size": 2
+      },
+      {
+        "title": "Al-Ba'th wa al-Nushur",
+        "size": 1
+      },
+      {
+        "title": "Ahkam al-Qur'an lil-Shafi'i",
+        "size": 3
+      },
+      {
+        "title": "Al-Qira'ah Khalf al-Imam",
+        "size": 0.5
+      },
+      {
+        "title": "Fadail al-Awqat",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Arba'in al-Sughra",
+        "size": 0.3
+      },
+      {
+        "title": "Hayat al-Anbiya'",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Jami' li-Shu'ab al-Iman",
+        "size": 2
+      },
+      {
+        "title": "Al-Targhib wa al-Tarhib",
+        "size": 1
+      },
+      {
+        "title": "Manaqib Ahmad ibn Hanbal",
+        "size": 1
+      },
+      {
+        "title": "Al-Qada' wa al-Qadar",
+        "size": 0.5
+      },
+      {
+        "title": "Fada'il al-Awqat",
+        "size": 0.5
+      }
+    ]
+  },
+  "ibn-abi-shaybah": {
+    "full-name": "Abu Bakr ibn Abi Shaybah",
+    "arabic-short-name": "ابن أبي شيبة",
+    "arabic-full-name": "أبو بكر عبد الله بن محمد بن أبي شيبة",
+    "died": "235 AH / 849 CE",
+    "works": [
+      {
+        "title": "Al-Musannaf",
+        "size": 15
+      },
+      {
+        "title": "Al-Musnad",
+        "size": 7
+      },
+      {
+        "title": "Al-Iman",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Arsh",
+        "size": 0.5
+      },
+      {
+        "title": "Kitab al-Adab",
+        "size": 0.5
+      },
+      {
+        "title": "Fadail al-Qur'an",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Du'a",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Tarikh",
+        "size": 1
+      },
+      {
+        "title": "Al-Jawabat fi al-Quran",
+        "size": 0.3
+      }
+    ]
+  },
+  "al-hakim-al-naysaburi": {
+    "full-name": "Muhammad ibn Abdullah al-Hakim al-Naysaburi",
+    "arabic-short-name": "الحاكم",
+    "arabic-full-name": "أبو عبد الله محمد بن عبد الله الحاكم النيسابوري",
+    "died": "405 AH / 1014 CE",
+    "works": [
+      {
+        "title": "Al-Mustadrak 'ala al-Sahihayn",
+        "size": 8
+      },
+      {
+        "title": "Ma'rifat 'Ulum al-Hadith",
+        "size": 2
+      },
+      {
+        "title": "Al-Madkhal ila al-Sahih",
+        "size": 1
+      },
+      {
+        "title": "Al-Iklil",
+        "size": 1
+      },
+      {
+        "title": "Tarikh Naysabur",
+        "size": 3
+      },
+      {
+        "title": "Al-Amali",
+        "size": 1
+      },
+      {
+        "title": "Fadail al-Shafi'i",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Du'afa",
+        "size": 0.5
+      },
+      {
+        "title": "Su'alat Mas'alah ibn Ibrahim",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Mustakhraj 'ala al-Bukhari wa Muslim",
+        "size": 1
+      },
+      {
+        "title": "Fadail al-Imam Ahmad",
+        "size": 0.3
+      }
+    ]
+  },
+  "al-daraqutni": {
+    "full-name": "Ali ibn Umar al-Daraqutni",
+    "arabic-short-name": "الدارقطني",
+    "arabic-full-name": "أبو الحسن علي بن عمر الدارقطني",
+    "died": "385 AH / 995 CE",
+    "works": [
+      {
+        "title": "Al-Sunan",
+        "size": 4
+      },
+      {
+        "title": "Al-'Ilal",
+        "size": 12
+      },
+      {
+        "title": "Al-Du'afa wa al-Matrukin",
+        "size": 1
+      },
+      {
+        "title": "Al-Mu'talif wa al-Mukhtalif",
+        "size": 4
+      },
+      {
+        "title": "Al-Afrad wa al-Gharaib",
+        "size": 3
+      },
+      {
+        "title": "Al-Nuzul",
+        "size": 0.5
+      },
+      {
+        "title": "Ru'yat Allah",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Sifat",
+        "size": 0.5
+      },
+      {
+        "title": "Fawa'id al-Daraqutni",
+        "size": 1
+      },
+      {
+        "title": "Al-Mustajad min Asma' al-Ruwat",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Taswi'ah",
+        "size": 1
+      },
+      {
+        "title": "Al-Mujarradah fi al-Sunan",
+        "size": 1
+      },
+      {
+        "title": "Ghara'ib Malik",
+        "size": 1
+      },
+      {
+        "title": "Su'alat al-Barqani",
+        "size": 0.5
+      },
+      {
+        "title": "Su'alat al-Hakim",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Iltizam (on conditions of hadith)",
+        "size": 0.5
+      },
+      {
+        "title": "Dhikr Asma' al-Tabi'in",
+        "size": 0.5
+      }
+    ]
+  },
+  "yahya-ibn-main": {
+    "full-name": "Yahya ibn Ma'in",
+    "arabic-short-name": "ابن معين",
+    "arabic-full-name": "أبو زكريا يحيى بن معين",
+    "died": "233 AH / 848 CE",
+    "works": [
+      {
+        "title": "Al-Tarikh wa al-'Ilal",
+        "size": 4
+      },
+      {
+        "title": "Al-Tarikh wa al-'Ilal",
+        "size": 2
+      },
+      {
+        "title": "Su'alat Ibn Junayd",
+        "size": 1
+      },
+      {
+        "title": "Su'alat Ibn Talhah al-Naysaburi",
+        "size": 0.5
+      },
+      {
+        "title": "Su'alat Ahmad ibn Abi Khaythamah",
+        "size": 0.5
+      },
+      {
+        "title": "Al-'Ilal wa al-Rijal",
+        "size": 0.5
+      },
+      {
+        "title": "Ma'rifat al-Rijal",
+        "size": 1
+      },
+      {
+        "title": "Al-Juz' al-Maqsud",
+        "size": 0.3
+      },
+      {
+        "title": "Su'alat Ibn al-Junayd (second recension)",
+        "size": 0.5
+      }
+    ]
+  },
+  "ali-ibn-al-madini": {
+    "full-name": "Ali ibn Abd Allah ibn al-Madini",
+    "arabic-short-name": "ابن المديني",
+    "arabic-full-name": "أبو الحسن علي بن عبد الله بن المديني",
+    "died": "234 AH / 849 CE",
+    "works": [
+      {
+        "title": "Al-'Ilal",
+        "size": 1
+      },
+      {
+        "title": "Su'alat Ibn Abi Shaybah",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Du'afa",
+        "size": 0.3
+      },
+      {
+        "title": "Kitab al-Asami wa al-Kuna",
+        "size": 0.5
+      },
+      {
+        "title": "Kitab al-Mudallissin",
+        "size": 0.3
+      },
+      {
+        "title": "Bayan Tadlis al-Thawri",
+        "size": 0.3
+      },
+      {
+        "title": "Kitab Man Rawa 'an al-Nabi",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Tawasul wa al-Wasilah (fragments)",
+        "size": 0.2
+      }
+    ]
+  },
+  "al-mizzi": {
+    "full-name": "Jamal al-Din Yusuf ibn Abd al-Rahman al-Mizzi",
+    "arabic-short-name": "المزي",
+    "arabic-full-name": "جمال الدين يوسف بن عبد الرحمن المزي",
+    "died": "742 AH / 1341 CE",
+    "works": [
+      {
+        "title": "Tahdhib al-Kamal fi Asma' al-Rijal",
+        "size": 35
+      },
+      {
+        "title": "Tuhfat al-Ashraf bi-Ma'rifat al-Atraf",
+        "size": 13
+      },
+      {
+        "title": "Al-Atraf",
+        "size": 3
+      },
+      {
+        "title": "Hashiyah 'ala al-Kamal",
+        "size": 1
+      },
+      {
+        "title": "Al-Arba'un al-Buldaniyyah",
+        "size": 0.5
+      },
+      {
+        "title": "Hashiyah 'ala Tahdhib al-Kamal (marginal additions)",
+        "size": 1
+      }
+    ]
+  },
+  "adh-dhahabi": {
+    "full-name": "Shams al-Din Muhammad ibn Ahmad al-Dhahabi",
+    "arabic-short-name": "الذهبي",
+    "arabic-full-name": "شمس الدين محمد بن أحمد الذهبي",
+    "died": "748 AH / 1348 CE",
+    "works": [
+      {
+        "title": "Siyar A'lam al-Nubala'",
+        "size": 23
+      },
+      {
+        "title": "Mizan al-I'tidal fi Naqd al-Rijal",
+        "size": 8
+      },
+      {
+        "title": "Tarikh al-Islam",
+        "size": 50
+      },
+      {
+        "title": "Al-Kashif fi Ma'rifat Man Lahu Riwayah",
+        "size": 4
+      },
+      {
+        "title": "Tadhkirat al-Huffaz",
+        "size": 5
+      },
+      {
+        "title": "Al-'Ibar fi Khabar Man Ghabar",
+        "size": 6
+      },
+      {
+        "title": "Mukhtasar al-Mustadrak",
+        "size": 3
+      },
+      {
+        "title": "Al-Mughni fi al-Du'afa'",
+        "size": 3
+      },
+      {
+        "title": "Diwan al-Du'afa'",
+        "size": 2
+      },
+      {
+        "title": "Al-Mushtabah fi al-Rijal",
+        "size": 2
+      },
+      {
+        "title": "Al-Kaba'ir",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Tajrid fi Asma' al-Sahabah",
+        "size": 3
+      },
+      {
+        "title": "Mu'jam al-Shuyukh al-Kabir",
+        "size": 6
+      },
+      {
+        "title": "Mu'jam al-Shuyukh al-Saghir",
+        "size": 2
+      },
+      {
+        "title": "Bayan Zaghal al-'Ilm",
+        "size": 0.3
+      },
+      {
+        "title": "Talhis al-Mustadrak",
+        "size": 3
+      },
+      {
+        "title": "Al-Risalah al-Dhababiyyah",
+        "size": 0.2
+      },
+      {
+        "title": "Mas'alah fi al-Sama'",
+        "size": 0.2
+      },
+      {
+        "title": "Al-Arba'un al-Buldaniyyah",
+        "size": 0.5
+      },
+      {
+        "title": "Nubdhah fi 'Ilm al-Hadith",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Radd 'ala Ibn al-Qaddah",
+        "size": 0.3
+      },
+      {
+        "title": "Juz' fi al-Wasatiyyah",
+        "size": 0.2
+      },
+      {
+        "title": "Mukhtasar al-'Uluw",
+        "size": 1
+      },
+      {
+        "title": "Al-Muqidhah fi 'Ilm Mustalah al-Hadith",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Mawqa'ah",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Kaba'ir wa Saghair al-Dhunub",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Wafi fi al-Wafayat (contribution)",
+        "size": 1
+      },
+      {
+        "title": "Ahadith Muntaqat min Musnad Ahmad",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Kashif al-Hathith (rijal)",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Kashif — al-Tarjamah al-Kamil (full abridgement of Tahdhib)",
+        "size": 4
+      },
+      {
+        "title": "Tuhfat al-Kiram fi Rijal al-Mu'jam al-Kabir (al-Tabarani)",
+        "size": 1
+      },
+      {
+        "title": "Al-Muntaqa min Minhaj al-I'tidal",
+        "size": 1
+      },
+      {
+        "title": "Risalah fi Sifat al-Nar wa al-Jannah",
+        "size": 0.3
+      },
+      {
+        "title": "Dhayl Tarikh al-Islam (continuation)",
+        "size": 3
+      },
+      {
+        "title": "Al-Tajrid fi Asma' al-Sahabah (Supplement)",
+        "size": 1
+      }
+    ]
+  },
+  "ibn-hajar-al-asqalani": {
+    "full-name": "Ahmad ibn Ali ibn Hajar al-Asqalani",
+    "arabic-short-name": "ابن حجر",
+    "arabic-full-name": "أبو الفضل أحمد بن علي بن حجر العسقلاني",
+    "died": "852 AH / 1449 CE",
+    "works": [
+      {
+        "title": "Fath al-Bari Sharh Sahih al-Bukhari",
+        "size": 30
+      },
+      {
+        "title": "Tahdhib al-Tahdhib",
+        "size": 12
+      },
+      {
+        "title": "Taqrib al-Tahdhib",
+        "size": 2
+      },
+      {
+        "title": "Lisan al-Mizan",
+        "size": 8
+      },
+      {
+        "title": "Al-Isabah fi Tamyiz al-Sahabah",
+        "size": 8
+      },
+      {
+        "title": "Bulugh al-Maram",
+        "size": 1
+      },
+      {
+        "title": "Al-Durar al-Kaminah fi A'yan al-Mi'ah al-Thaminah",
+        "size": 5
+      },
+      {
+        "title": "Inba' al-Ghumr bi-Abna' al-'Umr",
+        "size": 4
+      },
+      {
+        "title": "Al-Talkhis al-Habir",
+        "size": 4
+      },
+      {
+        "title": "Nuzhat al-Nazar fi Tawdih Nukhbat al-Fikar",
+        "size": 0.5
+      },
+      {
+        "title": "Nukhbat al-Fikar fi Mustalah Ahl al-Athar",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Qawl al-Musaddad fi al-Dhabb 'an Musnad Ahmad",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Matalib al-'Aliyah",
+        "size": 4
+      },
+      {
+        "title": "Taghliq al-Ta'liq",
+        "size": 5
+      },
+      {
+        "title": "Al-Wuqa'",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Amali al-Mutlaqah",
+        "size": 0.5
+      },
+      {
+        "title": "Dhayl al-Durar al-Kaminah",
+        "size": 1
+      },
+      {
+        "title": "Raf' al-Isr 'an Qudah Misr",
+        "size": 1
+      },
+      {
+        "title": "Al-Majma' al-Mu'assis lil-Mu'jam al-Mufahris",
+        "size": 1
+      },
+      {
+        "title": "Al-Zahr al-Nadhr fi Hal Ibn Hajar",
+        "size": 0.3
+      },
+      {
+        "title": "Tabaqat al-Mudallisin",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Kafi al-Shaf fi Takhrij Ahadith al-Kashshaf",
+        "size": 1
+      },
+      {
+        "title": "Diwan Shar'iyyah",
+        "size": 0.5
+      },
+      {
+        "title": "Al-'Ujab fi Bayan al-Asbab",
+        "size": 2
+      },
+      {
+        "title": "Muqaddimah Fath al-Bari",
+        "size": 1
+      },
+      {
+        "title": "Al-Nawafih al-'Atirah",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Diraya fi Takhrij Ahadith al-Hidayah",
+        "size": 2
+      },
+      {
+        "title": "Ithaf al-Maharah bi-Zawa'id al-Masanid al-'Ashara",
+        "size": 10
+      },
+      {
+        "title": "Nata'ij al-Afkar fi Takhrij Ahadith al-Adhkar",
+        "size": 4
+      },
+      {
+        "title": "Al-Taysir bi-Sharh al-Jami' al-Saghir (partial)",
+        "size": 1
+      },
+      {
+        "title": "Risalah fi Bayan al-Wad' (on fabricated hadith)",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Durar al-Kaminah — al-Dhayl wa al-Tatimmat",
+        "size": 1
+      },
+      {
+        "title": "Risalah fi Ahkam al-Saha wa al-Tibb",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Zahr al-Nadhr fi Hal al-Zayn al-'Iraqi",
+        "size": 0.3
+      },
+      {
+        "title": "Silsilat al-Dhahab fi al-Musalsalat",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Qawl al-Musammit fi Ahkam al-Basit",
+        "size": 0.3
+      },
+      {
+        "title": "Bahjat al-Nazar fi Rijal Ma'ani al-Athar",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Mughni 'an Hamli al-Asfar fi al-Asfar fi Takhrij ma fi al-Ihya' min al-Akhbar",
+        "size": 1
+      },
+      {
+        "title": "Al-Ajwibah 'ala Masa'il Ibn Khaldun al-Hadithiyyah",
+        "size": 0.3
+      }
+    ]
+  },
+  "ibn-rajab": {
+    "full-name": "Abd al-Rahman ibn Ahmad ibn Rajab al-Hanbali",
+    "arabic-short-name": "ابن رجب",
+    "arabic-full-name": "زين الدين عبد الرحمن بن أحمد بن رجب الحنبلي",
+    "died": "795 AH / 1393 CE",
+    "works": [
+      {
+        "title": "Jami' al-'Ulum wa al-Hikam",
+        "size": 3
+      },
+      {
+        "title": "Fath al-Bari Sharh Sahih al-Bukhari",
+        "size": 10
+      },
+      {
+        "title": "Latai'f al-Ma'arif",
+        "size": 1
+      },
+      {
+        "title": "Dhayl Tabaqat al-Hanabilah",
+        "size": 3
+      },
+      {
+        "title": "Al-Qawa'id al-Fiqhiyyah",
+        "size": 1
+      },
+      {
+        "title": "Sharh 'Ilal al-Tirmidhi",
+        "size": 2
+      },
+      {
+        "title": "Ikhtiyar al-Awla fi Sharh Hadith Ikhtisam al-Mala' al-A'la",
+        "size": 0.5
+      },
+      {
+        "title": "Ahwal al-Qubur",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Farq bayna al-Nasihah wa al-Ta'yir",
+        "size": 0.2
+      },
+      {
+        "title": "Al-Istighna' bi al-Qur'an",
+        "size": 0.3
+      },
+      {
+        "title": "Bayan Fadl 'Ilm al-Salaf",
+        "size": 0.2
+      },
+      {
+        "title": "Al-Hikmah min Taskhir al-Kawn lil-Insan",
+        "size": 0.2
+      },
+      {
+        "title": "Nuzhat al-Asma' fi Mas'alat al-Asma'",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Takhwif min al-Nar",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Radd 'ala Man Ittaba' Ghayra al-Madhahib al-Arba'ah",
+        "size": 0.3
+      },
+      {
+        "title": "Kalimat al-Ikhlas wa Tahqiq Ma'naha",
+        "size": 0.3
+      },
+      {
+        "title": "Sharh Hadith Ma Dhi'ban Ja'i'an",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Wara'",
+        "size": 0.2
+      },
+      {
+        "title": "Al-Dhayl 'ala Tabaqat al-Hanabilah (completed work)",
+        "size": 3
+      },
+      {
+        "title": "Majalis Rajab (lessons on repentance)",
+        "size": 0.3
+      },
+      {
+        "title": "Istikhraj li-Ahkam al-Khawatir",
+        "size": 0.2
+      }
+    ]
+  },
+  "at-tabari": {
+    "full-name": "Muhammad ibn Jarir al-Tabari",
+    "arabic-short-name": "الطبري",
+    "arabic-full-name": "أبو جعفر محمد بن جرير الطبري",
+    "died": "310 AH / 923 CE",
+    "works": [
+      {
+        "title": "Jami' al-Bayan 'an Ta'wil Ay al-Qur'an",
+        "size": 30
+      },
+      {
+        "title": "Tarikh al-Rusul wa al-Muluk",
+        "size": 30
+      },
+      {
+        "title": "Ikhtilaf al-Fuqaha'",
+        "size": 3
+      },
+      {
+        "title": "Tahdhib al-Athar",
+        "size": 8
+      },
+      {
+        "title": "Adab al-Nufus al-Jayyidah",
+        "size": 0.5
+      },
+      {
+        "title": "Sarimah al-Ma'i fi Ahkam al-Nabi",
+        "size": 0.5
+      },
+      {
+        "title": "Akhbar al-Rusul wa al-Muluk",
+        "size": 10
+      },
+      {
+        "title": "Al-Tabsir fi Ma'alim al-Din",
+        "size": 0.5
+      },
+      {
+        "title": "Sarihat al-Sunna (creed pamphlet)",
+        "size": 0.2
+      }
+    ]
+  },
+  "ibn-kathir": {
+    "full-name": "Ismail ibn Umar ibn Kathir al-Dimashqi",
+    "arabic-short-name": "ابن كثير",
+    "arabic-full-name": "أبو الفداء إسماعيل بن عمر بن كثير الدمشقي",
+    "died": "774 AH / 1373 CE",
+    "works": [
+      {
+        "title": "Tafsir al-Qur'an al-'Azim",
+        "size": 15
+      },
+      {
+        "title": "Al-Bidayah wa al-Nihayah",
+        "size": 20
+      },
+      {
+        "title": "Al-Ba'ith al-Hathith Sharh Ikhtisar 'Ulum al-Hadith",
+        "size": 1
+      },
+      {
+        "title": "Jami' al-Masanid wa al-Sunan",
+        "size": 20
+      },
+      {
+        "title": "Ikhtisar 'Ulum al-Hadith",
+        "size": 1
+      },
+      {
+        "title": "Al-Fusul fi Sirah al-Rasul",
+        "size": 2
+      },
+      {
+        "title": "Tabaqat al-Fuqaha' al-Shafi'iyyah",
+        "size": 2
+      },
+      {
+        "title": "Al-Mukhtasar fi Sirah Rasul Allah",
+        "size": 1
+      },
+      {
+        "title": "Musnad al-Shaykhayn",
+        "size": 2
+      },
+      {
+        "title": "Al-Kawakib al-Durriyyah",
+        "size": 1
+      },
+      {
+        "title": "Fatawa Ibn Kathir",
+        "size": 1
+      },
+      {
+        "title": "Qisas al-Anbiya'",
+        "size": 2
+      },
+      {
+        "title": "Sharh al-Bukhari",
+        "size": 1
+      },
+      {
+        "title": "Al-Takmilah fi ma Wuqifa min Takhrij Ahadith al-Minhaj",
+        "size": 1
+      },
+      {
+        "title": "Manaqib al-Imam al-Shafi'i",
+        "size": 0.5
+      }
+    ]
+  },
+  "ahmad-ibn-hanbal": {
+    "full-name": "Ahmad ibn Muhammad ibn Hanbal al-Shaybani",
+    "arabic-short-name": "ابن حنبل",
+    "arabic-full-name": "أبو عبد الله أحمد بن محمد بن حنبل الشيباني",
+    "died": "241 AH / 855 CE",
+    "works": [
+      {
+        "title": "Al-Musnad",
+        "size": 45
+      },
+      {
+        "title": "Al-'Ilal wa Ma'rifat al-Rijal",
+        "size": 4
+      },
+      {
+        "title": "Al-Zuhd",
+        "size": 3
+      },
+      {
+        "title": "Fadail al-Sahabah",
+        "size": 3
+      },
+      {
+        "title": "Al-Wara'",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Radd 'ala al-Zanadiqa wa al-Jahmiyyah",
+        "size": 0.5
+      },
+      {
+        "title": "Kitab al-Sunnah",
+        "size": 2
+      },
+      {
+        "title": "Al-Masa'il",
+        "size": 3
+      },
+      {
+        "title": "Masa'il Ahmad — Riwayat Abu Dawud",
+        "size": 2
+      },
+      {
+        "title": "Masa'il Ahmad — Riwayat Ibn Hani'",
+        "size": 2
+      },
+      {
+        "title": "Masa'il Ahmad — Riwayat al-Marrudi",
+        "size": 1
+      },
+      {
+        "title": "Masa'il Ahmad — Riwayat Ibn al-Hakim",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Asami wa al-Kuna",
+        "size": 1
+      },
+      {
+        "title": "Tafsir al-Qur'an",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Manasik al-Kabir",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Manasik al-Saghir",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Muqna'",
+        "size": 1
+      },
+      {
+        "title": "Risalah fi al-Salah",
+        "size": 0.2
+      },
+      {
+        "title": "Masa'il Ahmad — Riwayat Salih ibn Ahmad",
+        "size": 2
+      },
+      {
+        "title": "Al-'Aqidah (Usul al-Sunnah)",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Radd 'ala al-Qadariyyah (fragment)",
+        "size": 0.2
+      }
+    ]
+  },
+  "imam-abu-hanifa": {
+    "full-name": "Nu'man ibn Thabit (Abu Hanifa)",
+    "arabic-short-name": "أبو حنيفة",
+    "arabic-full-name": "أبو حنيفة النعمان بن ثابت",
+    "died": "150 AH / 767 CE",
+    "works": [
+      {
+        "title": "Al-Fiqh al-Akbar",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Fiqh al-Absat",
+        "size": 0.3
+      },
+      {
+        "title": "Al-'Alim wa al-Muta'allim",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah ila 'Uthman al-Batti",
+        "size": 0.1
+      },
+      {
+        "title": "Al-Wasiyyah",
+        "size": 0.1
+      },
+      {
+        "title": "Musnad Abi Hanifah",
+        "size": 1
+      },
+      {
+        "title": "Al-Qasd wa al-Ruju' (attributed)",
+        "size": 0.2
+      }
+    ]
+  },
+  "imam-malik": {
+    "full-name": "Malik ibn Anas al-Asbahi",
+    "arabic-short-name": "مالك",
+    "arabic-full-name": "أبو عبد الله مالك بن أنس الأصبحي",
+    "died": "179 AH / 795 CE",
+    "works": [
+      {
+        "title": "Al-Muwatta'",
+        "size": 3
+      },
+      {
+        "title": "Al-Mudawwanah al-Kubra",
+        "size": 12
+      },
+      {
+        "title": "Risalah ila al-Layth ibn Sa'd",
+        "size": 0.1
+      },
+      {
+        "title": "Risalah ila Ibn Wahb",
+        "size": 0.1
+      },
+      {
+        "title": "Al-Muwatta' — Riwayat Muhammad ibn al-Hasan",
+        "size": 3
+      },
+      {
+        "title": "Al-Muwatta' — Riwayat Abu Mus'ab al-Zuhri",
+        "size": 3
+      },
+      {
+        "title": "Al-Muwatta' — Riwayat Yahya ibn Yahya al-Laythi",
+        "size": 3
+      },
+      {
+        "title": "Al-Muwatta' — Riwayat Suwayd ibn Sa'id",
+        "size": 2
+      }
+    ]
+  },
+  "imam-shafi": {
+    "full-name": "Muhammad ibn Idris al-Shafi'i",
+    "arabic-short-name": "الشافعي",
+    "arabic-full-name": "أبو عبد الله محمد بن إدريس الشافعي",
+    "died": "204 AH / 820 CE",
+    "works": [
+      {
+        "title": "Al-Umm",
+        "size": 10
+      },
+      {
+        "title": "Al-Risalah",
+        "size": 1
+      },
+      {
+        "title": "Musnad al-Shafi'i",
+        "size": 2
+      },
+      {
+        "title": "Ikhtilaf al-Hadith",
+        "size": 1
+      },
+      {
+        "title": "Al-Qiyas",
+        "size": 0.3
+      },
+      {
+        "title": "Ibtal al-Istihsan",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Radd 'ala Muhammad ibn al-Hasan al-Shaybani",
+        "size": 1
+      },
+      {
+        "title": "Ikhtilaf Malik wa al-Shafi'i",
+        "size": 0.5
+      },
+      {
+        "title": "Ikhtilaf al-'Iraqiyyin",
+        "size": 0.5
+      },
+      {
+        "title": "Siyar al-Awza'i",
+        "size": 0.3
+      },
+      {
+        "title": "Jima' al-'Ilm",
+        "size": 0.5
+      },
+      {
+        "title": "Diwan al-Shafi'i",
+        "size": 0.5
+      },
+      {
+        "title": "Fadail Quraysh",
+        "size": 0.2
+      },
+      {
+        "title": "Al-Hujjah",
+        "size": 2
+      },
+      {
+        "title": "Ikhtilaf Abi Hanifah wa Ibn Abi Layla",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Mabsut (al-qadim, Baghdad recension, partial)",
+        "size": 3
+      }
+    ]
+  },
+  "al-ghazali": {
+    "full-name": "Abu Hamid Muhammad ibn Muhammad al-Ghazali",
+    "arabic-short-name": "الغزالي",
+    "arabic-full-name": "أبو حامد محمد بن محمد الغزالي",
+    "died": "505 AH / 1111 CE",
+    "works": [
+      {
+        "title": "Ihya' 'Ulum al-Din",
+        "size": 16
+      },
+      {
+        "title": "Tahafut al-Falasifah",
+        "size": 2
+      },
+      {
+        "title": "Al-Mustasfa min 'Ilm al-Usul",
+        "size": 3
+      },
+      {
+        "title": "Al-Iqtisad fi al-I'tiqad",
+        "size": 1
+      },
+      {
+        "title": "Al-Maqsad al-Asna fi Sharh Asma' Allah al-Husna",
+        "size": 1
+      },
+      {
+        "title": "Maqasid al-Falasifah",
+        "size": 1
+      },
+      {
+        "title": "Mi'yar al-'Ilm",
+        "size": 1
+      },
+      {
+        "title": "Mihakk al-Nazar fi al-Mantiq",
+        "size": 0.5
+      },
+      {
+        "title": "Faysal al-Tafriqah bayna al-Islam wa al-Zandaqah",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Qistas al-Mustaqim",
+        "size": 0.5
+      },
+      {
+        "title": "Kimiya-yi Sa'adat",
+        "size": 4
+      },
+      {
+        "title": "Jawahir al-Qur'an",
+        "size": 0.5
+      },
+      {
+        "title": "Mishkat al-Anwar",
+        "size": 0.5
+      },
+      {
+        "title": "Ayyuha al-Walad",
+        "size": 0.2
+      },
+      {
+        "title": "Al-Munqidh min al-Dalal",
+        "size": 0.3
+      },
+      {
+        "title": "Rawdat al-Talibin wa 'Umdat al-Salikin",
+        "size": 0.5
+      },
+      {
+        "title": "Bidayat al-Hidayah",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Ma'arif al-'Aqliyyah",
+        "size": 0.3
+      },
+      {
+        "title": "Nasihat al-Muluk",
+        "size": 0.5
+      },
+      {
+        "title": "Sirr al-'Alamin wa Kashf ma fi al-Darayn",
+        "size": 0.5
+      },
+      {
+        "title": "Minhaj al-'Abidin",
+        "size": 0.5
+      },
+      {
+        "title": "Ilm al-Ladunni",
+        "size": 0.2
+      },
+      {
+        "title": "Al-Wajiz fi Fiqh al-Imam al-Shafi'i",
+        "size": 2
+      },
+      {
+        "title": "Al-Wasit",
+        "size": 4
+      },
+      {
+        "title": "Al-Basit",
+        "size": 5
+      },
+      {
+        "title": "Khulasah al-Mukhtasar",
+        "size": 1
+      },
+      {
+        "title": "Iljam al-'Awamm 'an 'Ilm al-Kalam",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Risalah al-Laduniyyah",
+        "size": 0.2
+      },
+      {
+        "title": "Ihya' al-'Ulum (abridged: Mukhtasar al-Ihya')",
+        "size": 2
+      },
+      {
+        "title": "Maqsad al-Asna (alternate title: al-Maqsad)",
+        "size": 0.5
+      },
+      {
+        "title": "Talbis Iblis al-Radd 'ala al-Batiniyyah",
+        "size": 0.5
+      },
+      {
+        "title": "Fadail al-Anam min Rasa'il Hujjat al-Islam",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Arba'in fi Usul al-Din",
+        "size": 1
+      },
+      {
+        "title": "Ihya' 'Ulum al-Din — Rub' al-'Ibadat (Vol. 1)",
+        "size": 4
+      },
+      {
+        "title": "Ihya' 'Ulum al-Din — Rub' al-'Adat (Vol. 2)",
+        "size": 4
+      },
+      {
+        "title": "Ihya' 'Ulum al-Din — Rub' al-Muhlikat (Vol. 3)",
+        "size": 4
+      },
+      {
+        "title": "Ihya' 'Ulum al-Din — Rub' al-Munjiyyat (Vol. 4)",
+        "size": 4
+      },
+      {
+        "title": "Risalah al-Qudsiyyah fi Qawa'id al-'Aqa'id",
+        "size": 0.3
+      },
+      {
+        "title": "Jawahir al-Qur'an (full text)",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Maqsad al-Asna fi Sharh Asma' Allah al-Husna (full text)",
+        "size": 1
+      },
+      {
+        "title": "Fadail al-Batiniyyah wa Fada'il al-Mustazhiriyyah",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Qanun al-Kulli fi al-Ta'wil",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah ila Abi Bakr ibn al-'Arabi",
+        "size": 0.2
+      }
+    ]
+  },
+  "ibn-taymiyyah": {
+    "full-name": "Taqi al-Din Ahmad ibn Abd al-Halim ibn Taymiyyah",
+    "arabic-short-name": "ابن تيمية",
+    "arabic-full-name": "تقي الدين أحمد بن عبد الحليم بن تيمية",
+    "died": "728 AH / 1328 CE",
+    "works": [
+      {
+        "title": "Majmu' al-Fatawa",
+        "size": 37
+      },
+      {
+        "title": "Minhaj al-Sunnah al-Nabawiyyah",
+        "size": 8
+      },
+      {
+        "title": "Al-'Aqidah al-Wasitiyyah",
+        "size": 0.3
+      },
+      {
+        "title": "Al-'Aqidah al-Hamawiyyah",
+        "size": 0.5
+      },
+      {
+        "title": "Al-'Aqidah al-Tadmuriyyah",
+        "size": 0.5
+      },
+      {
+        "title": "Dar' Ta'arud al-'Aql wa al-Naql",
+        "size": 10
+      },
+      {
+        "title": "Al-Safadiyyah",
+        "size": 4
+      },
+      {
+        "title": "Al-Radd 'ala al-Mantiqiyyin",
+        "size": 3
+      },
+      {
+        "title": "Al-Nubuwwat",
+        "size": 3
+      },
+      {
+        "title": "Bayan Talbis al-Jahmiyyah",
+        "size": 10
+      },
+      {
+        "title": "Al-Istiqamah",
+        "size": 3
+      },
+      {
+        "title": "Iqtida' al-Sirat al-Mustaqim",
+        "size": 2
+      },
+      {
+        "title": "Al-Furqan bayna Awliya' al-Rahman wa Awliya' al-Shaytan",
+        "size": 0.5
+      },
+      {
+        "title": "Qa'idah Jalilah fi al-Tawassul wa al-Wasilah",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Jawab al-Sahih liman Baddala Din al-Masih",
+        "size": 6
+      },
+      {
+        "title": "Al-Hisbah fi al-Islam",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Siyasah al-Shar'iyyah",
+        "size": 1
+      },
+      {
+        "title": "Al-'Ubudiyyah",
+        "size": 0.5
+      },
+      {
+        "title": "Sharh al-'Aqidah al-Isfahaniyyah",
+        "size": 1
+      },
+      {
+        "title": "Risalah fi al-Sama' wa al-Raqs",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Jawab al-Bahir fi Zuwwar al-Maqabir",
+        "size": 0.3
+      },
+      {
+        "title": "Qa'idah fi al-Mahabbah",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Tawbah",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Ihtijaj bi al-Qadar",
+        "size": 0.2
+      },
+      {
+        "title": "Al-Risalah al-Madaniyyah",
+        "size": 0.2
+      },
+      {
+        "title": "Al-Tis'iniyyah (comprehensive refutation)",
+        "size": 3
+      },
+      {
+        "title": "Sharh Hadith al-Nuzul",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Farq al-Mubin bayn al-Talaq wa al-Yamin",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi al-Qiyas",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Mas'alah al-Mawsiliyyah al-Ula",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Radd 'ala al-Akhna'i fi Masa'ilat al-Ziyarah",
+        "size": 0.5
+      },
+      {
+        "title": "Raf' al-Malam 'an al-A'immat al-A'lam",
+        "size": 0.3
+      },
+      {
+        "title": "Al-'Aqidah al-Qadiriyyah",
+        "size": 0.3
+      },
+      {
+        "title": "Sharh al-'Umdat fi al-Fiqh (Hanbali fiqh)",
+        "size": 3
+      },
+      {
+        "title": "Al-Sarim al-Maslul 'ala Shatim al-Rasul",
+        "size": 3
+      },
+      {
+        "title": "Qa'idah fi Tawbat al-Munafiqin",
+        "size": 0.2
+      },
+      {
+        "title": "Al-Mas'alah al-Mawsiliyyah al-Thaniyyah",
+        "size": 0.3
+      },
+      {
+        "title": "Qa'idah fi al-Tawakkul",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Risalah al-Tadmuriyyah fi Tahqiq al-Ithbat li-Asma' Allah wa Sifatihi",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah fi al-Ziyarah wa al-Istighathah",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Tabyin fi Sirat al-Husayn",
+        "size": 0.5
+      },
+      {
+        "title": "Qa'idah fi al-Inabah wa al-Khushu'",
+        "size": 0.2
+      },
+      {
+        "title": "Al-Furqan bayna al-Haqq wa al-Batil",
+        "size": 0.3
+      },
+      {
+        "title": "Sharh al-'Aqidah al-Wasitiyyah (detailed commentary)",
+        "size": 1
+      },
+      {
+        "title": "Risalah fi al-Du'a' wa al-Tawassul",
+        "size": 0.2
+      }
+    ]
+  },
+  "ibn-qayyim": {
+    "full-name": "Shams al-Din Muhammad ibn Abi Bakr ibn Qayyim al-Jawziyyah",
+    "arabic-short-name": "ابن القيم",
+    "arabic-full-name": "شمس الدين محمد بن أبي بكر بن قيم الجوزية",
+    "died": "751 AH / 1350 CE",
+    "works": [
+      {
+        "title": "Zad al-Ma'ad fi Hady Khayr al-'Ibad",
+        "size": 6
+      },
+      {
+        "title": "Madarij al-Salikin",
+        "size": 6
+      },
+      {
+        "title": "I'lam al-Muwaqqi'in 'an Rabb al-'Alamin",
+        "size": 6
+      },
+      {
+        "title": "Miftah Dar al-Sa'adah",
+        "size": 4
+      },
+      {
+        "title": "Shifa' al-'Alil",
+        "size": 3
+      },
+      {
+        "title": "Al-Tibb al-Nabawi",
+        "size": 2
+      },
+      {
+        "title": "Al-Wabil al-Sayyib min al-Kalim al-Tayyib",
+        "size": 1
+      },
+      {
+        "title": "Al-Fawa'id",
+        "size": 1
+      },
+      {
+        "title": "Al-Ruh",
+        "size": 2
+      },
+      {
+        "title": "Rawdat al-Muhibbin wa Nuzhat al-Mushtaqin",
+        "size": 2
+      },
+      {
+        "title": "Al-Jawab al-Kafi liman Sa'ala 'an al-Dawa' al-Shafi",
+        "size": 1
+      },
+      {
+        "title": "Hadi al-Arwah ila Bilad al-Afrah",
+        "size": 2
+      },
+      {
+        "title": "Al-Da' wa al-Dawa'",
+        "size": 1
+      },
+      {
+        "title": "Tariq al-Hijratayn wa Bab al-Sa'adatayn",
+        "size": 2
+      },
+      {
+        "title": "Al-Kafiyah al-Shafiyah",
+        "size": 2
+      },
+      {
+        "title": "Nuniyyah Ibn al-Qayyim",
+        "size": 1
+      },
+      {
+        "title": "Bada'i' al-Fawa'id",
+        "size": 4
+      },
+      {
+        "title": "Uddat al-Sabirin wa Dhakhirat al-Shakirin",
+        "size": 1
+      },
+      {
+        "title": "Al-Turuq al-Hukmiyyah fi al-Siyasah al-Shar'iyyah",
+        "size": 2
+      },
+      {
+        "title": "Ahkam Ahl al-Dhimmah",
+        "size": 3
+      },
+      {
+        "title": "Al-Manar al-Munif fi al-Sahih wa al-Da'if",
+        "size": 0.5
+      },
+      {
+        "title": "Jala' al-Afham fi al-Salah wa al-Salam 'ala Khayr al-Anam",
+        "size": 2
+      },
+      {
+        "title": "Amthal al-Qur'an",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Tabyan fi Aqsam al-Qur'an",
+        "size": 1
+      },
+      {
+        "title": "Tuhfat al-Mawdud bi-Ahkam al-Mawlud",
+        "size": 1
+      },
+      {
+        "title": "Al-Furusiyyah",
+        "size": 1
+      },
+      {
+        "title": "Hashiyah 'ala Sunan Abi Dawud",
+        "size": 2
+      },
+      {
+        "title": "Mukhtasar al-Sawa'iq al-Mursalah",
+        "size": 3
+      },
+      {
+        "title": "Al-Sawa'iq al-Mursalah 'ala al-Jahmiyyah wa al-Mu'attilah",
+        "size": 8
+      },
+      {
+        "title": "Ighathat al-Lahfan min Masayid al-Shaytan",
+        "size": 2
+      },
+      {
+        "title": "Al-Ruh (full text)",
+        "size": 2
+      },
+      {
+        "title": "Miftah Dar al-Sa'adah (second volume)",
+        "size": 2
+      },
+      {
+        "title": "Asma' Mu'allafat Ibn Taymiyyah (bio-bibliography)",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Wabilu al-Sayyib (complete text)",
+        "size": 1
+      },
+      {
+        "title": "Miftah Dar al-Sa'adah — al-Juz' al-Awwal",
+        "size": 2
+      },
+      {
+        "title": "Miftah Dar al-Sa'adah — al-Juz' al-Thani",
+        "size": 2
+      },
+      {
+        "title": "Badai' al-Fawa'id — Juz' al-Awwal",
+        "size": 2
+      },
+      {
+        "title": "Sharh al-Manazumah al-Mimiyyah (Nuniyyah commentary)",
+        "size": 2
+      },
+      {
+        "title": "Risalah fi al-Sam' wa al-Wajd wa al-Raqs",
+        "size": 0.2
+      },
+      {
+        "title": "Hadi al-Arwah ila Bilad al-Afrah (complete text)",
+        "size": 2
+      }
+    ]
+  },
+  "al-mawardi": {
+    "full-name": "Ali ibn Muhammad al-Mawardi",
+    "arabic-short-name": "الماوردي",
+    "arabic-full-name": "أبو الحسن علي بن محمد الماوردي",
+    "died": "450 AH / 1058 CE",
+    "works": [
+      {
+        "title": "Al-Ahkam al-Sultaniyyah",
+        "size": 2
+      },
+      {
+        "title": "Al-Hawi al-Kabir",
+        "size": 20
+      },
+      {
+        "title": "Adab al-Dunya wa al-Din",
+        "size": 2
+      },
+      {
+        "title": "Qawanin al-Wizarah",
+        "size": 1
+      },
+      {
+        "title": "Al-Iqna'",
+        "size": 2
+      },
+      {
+        "title": "A'lam al-Nubuwwah",
+        "size": 1
+      },
+      {
+        "title": "Nasihat al-Muluk",
+        "size": 1
+      },
+      {
+        "title": "Adab al-Qadi",
+        "size": 1
+      },
+      {
+        "title": "Tashil al-Nazar wa Ta'jil al-Zafar",
+        "size": 1
+      },
+      {
+        "title": "Al-Nukat wa al-'Uyun",
+        "size": 6
+      },
+      {
+        "title": "Al-Amthal wa al-Hikam",
+        "size": 1
+      },
+      {
+        "title": "Al-Zahr al-Mukhtar (literary anthology)",
+        "size": 0.5
+      }
+    ]
+  },
+  "al-juwayni": {
+    "full-name": "Abd al-Malik ibn Abd Allah al-Juwayni (Imam al-Haramayn)",
+    "arabic-short-name": "الجويني",
+    "arabic-full-name": "أبو المعالي عبد الملك بن عبد الله الجويني",
+    "died": "478 AH / 1085 CE",
+    "works": [
+      {
+        "title": "Nihayat al-Matlab fi Dirayat al-Madhhab",
+        "size": 20
+      },
+      {
+        "title": "Al-Burhan fi Usul al-Fiqh",
+        "size": 4
+      },
+      {
+        "title": "Al-'Aqidah al-Nizamiyyah",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Irshad ila Qawati' al-Adillah fi Usul al-I'tiqad",
+        "size": 1
+      },
+      {
+        "title": "Luma' al-Adillah fi Qawa'id 'Aqa'id Ahl al-Sunnah",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Ghiyathi",
+        "size": 2
+      },
+      {
+        "title": "Al-Waraqat fi Usul al-Fiqh",
+        "size": 0.2
+      },
+      {
+        "title": "Al-Talkhis fi Usul al-Fiqh",
+        "size": 2
+      },
+      {
+        "title": "Mughith al-Khalq fi Ikhtiyar al-Haqq",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Kafiyah fi al-Jadal",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Shamilah (comprehensive kalam, lost except fragments)",
+        "size": 0.5
+      },
+      {
+        "title": "Mughith al-Khalq fi Tarjih al-Qawl al-Haqq",
+        "size": 0.5
+      }
+    ]
+  },
+  "al-razi-fakhr-al-din": {
+    "full-name": "Muhammad ibn Umar Fakhr al-Din al-Razi",
+    "arabic-short-name": "الرازي",
+    "arabic-full-name": "محمد بن عمر فخر الدين الرازي",
+    "died": "606 AH / 1210 CE",
+    "works": [
+      {
+        "title": "Mafatih al-Ghayb",
+        "size": 32
+      },
+      {
+        "title": "Al-Muhassal fi Usul al-Din",
+        "size": 1
+      },
+      {
+        "title": "Al-Matalib al-'Aliyah",
+        "size": 8
+      },
+      {
+        "title": "Al-Arba'in fi Usul al-Din",
+        "size": 2
+      },
+      {
+        "title": "Nihayat al-'Uqul fi Dirayat al-Usul",
+        "size": 4
+      },
+      {
+        "title": "Muhassal Afkar al-Mutaqaddimin wa al-Muta'akhkhirin",
+        "size": 1
+      },
+      {
+        "title": "Al-Mahsul fi 'Ilm al-Usul",
+        "size": 6
+      },
+      {
+        "title": "Al-Ma'alim fi Usul al-Din wa Usul al-Fiqh",
+        "size": 1
+      },
+      {
+        "title": "Sharh al-Isharat wa al-Tanbihat",
+        "size": 4
+      },
+      {
+        "title": "Sharh 'Uyun al-Hikmah",
+        "size": 3
+      },
+      {
+        "title": "Al-Mulakhkhas fi al-Falsafah wa al-Mantiq",
+        "size": 2
+      },
+      {
+        "title": "Sharh al-Wajiz li al-Ghazali",
+        "size": 6
+      },
+      {
+        "title": "Kitab al-Nafs wa al-Ruh",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Bayan wa al-Burhan",
+        "size": 1
+      },
+      {
+        "title": "Asrar al-Tanzil wa Anwar al-Ta'wil",
+        "size": 2
+      },
+      {
+        "title": "Risalah fi al-Tanbih 'ala Ba'd al-Asrar",
+        "size": 0.3
+      },
+      {
+        "title": "Kitab al-Firaq wa al-Madhahib",
+        "size": 0.5
+      },
+      {
+        "title": "Lubab al-Isharat (abridgment of Ibn Sina)",
+        "size": 1
+      },
+      {
+        "title": "Risalah fi al-Nafs wa al-Ruh",
+        "size": 0.5
+      },
+      {
+        "title": "Sharh al-Mufassal li-Ibn Ya'ish (grammar)",
+        "size": 2
+      },
+      {
+        "title": "Al-Zubdah fi Usul al-Fiqh",
+        "size": 0.5
+      }
+    ]
+  },
+  "al-iji": {
+    "full-name": "Abd al-Rahman ibn Ahmad al-Iji",
+    "arabic-short-name": "الإيجي",
+    "arabic-full-name": "عضد الدين عبد الرحمن بن أحمد الإيجي",
+    "died": "756 AH / 1355 CE",
+    "works": [
+      {
+        "title": "Al-Mawaqif fi 'Ilm al-Kalam",
+        "size": 4
+      },
+      {
+        "title": "Jawhar al-Kalam",
+        "size": 1
+      },
+      {
+        "title": "Al-Risalah al-Wad'iyyah",
+        "size": 0.2
+      },
+      {
+        "title": "Sharh Mukhtasar Ibn al-Hajib",
+        "size": 3
+      },
+      {
+        "title": "Al-Adab fi al-Bahth wa al-Munazarah",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Risalah al-'Adudiyyah fi al-Mantiq",
+        "size": 0.3
+      },
+      {
+        "title": "Sharh al-Mukhtasar fi al-Kalam",
+        "size": 1
+      }
+    ]
+  },
+  "al-taftazani": {
+    "full-name": "Sa'd al-Din Mas'ud ibn Umar al-Taftazani",
+    "arabic-short-name": "التفتازاني",
+    "arabic-full-name": "سعد الدين مسعود بن عمر التفتازاني",
+    "died": "792 AH / 1390 CE",
+    "works": [
+      {
+        "title": "Sharh al-Maqasid",
+        "size": 5
+      },
+      {
+        "title": "Sharh al-'Aqa'id al-Nasafiyyah",
+        "size": 1
+      },
+      {
+        "title": "Al-Mutawwal fi Sharh Talkhis al-Miftah",
+        "size": 4
+      },
+      {
+        "title": "Al-Mukhtasar",
+        "size": 1
+      },
+      {
+        "title": "Sharh al-Risalah al-Shamsiyyah",
+        "size": 1
+      },
+      {
+        "title": "Sharh al-Kafiyah",
+        "size": 2
+      },
+      {
+        "title": "Sharh Tasrif al-'Izzi",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Fatawa",
+        "size": 0.5
+      },
+      {
+        "title": "Sharh Mukhtasar Ibn al-Hajib",
+        "size": 3
+      },
+      {
+        "title": "Irshad al-Hadi",
+        "size": 0.5
+      },
+      {
+        "title": "Tahdhib al-Mantiq wa al-Kalam",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Maqasid fi 'Ilm al-Kalam (his original text)",
+        "size": 1
+      }
+    ]
+  },
+  "al-jurjani": {
+    "full-name": "Ali ibn Muhammad al-Sayyid al-Sharif al-Jurjani",
+    "arabic-short-name": "الجرجاني",
+    "arabic-full-name": "علي بن محمد السيد الشريف الجرجاني",
+    "died": "816 AH / 1413 CE",
+    "works": [
+      {
+        "title": "Al-Ta'rifat",
+        "size": 0.5
+      },
+      {
+        "title": "Sharh al-Mawaqif",
+        "size": 8
+      },
+      {
+        "title": "Sharh al-Matali'",
+        "size": 2
+      },
+      {
+        "title": "Sharh al-Fara'id al-Sirajiyyah",
+        "size": 1
+      },
+      {
+        "title": "Hashiyah 'ala Sharh al-'Aqa'id al-Nasafiyyah",
+        "size": 1
+      },
+      {
+        "title": "Hashiyah 'ala Sharh al-Maqasid",
+        "size": 2
+      },
+      {
+        "title": "Al-Risalah al-Kubra fi al-Tasawwuf",
+        "size": 0.3
+      },
+      {
+        "title": "Sharh al-Kafiyah",
+        "size": 1
+      },
+      {
+        "title": "Miftah al-Balaghat",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah fi 'Ilm al-Kalam",
+        "size": 0.3
+      },
+      {
+        "title": "Sharh Hikmah al-'Ayn",
+        "size": 1
+      },
+      {
+        "title": "Hashiyah 'ala Sharh al-Mutawwal",
+        "size": 1
+      },
+      {
+        "title": "Al-Risalah fi 'Ilm al-Wad'",
+        "size": 0.2
+      },
+      {
+        "title": "Al-Kubra fi al-Mantiq",
+        "size": 0.5
+      }
+    ]
+  },
+  "farabi": {
+    "full-name": "Abu Nasr Muhammad al-Farabi",
+    "arabic-short-name": "الفارابي",
+    "arabic-full-name": "أبو نصر محمد بن محمد الفارابي",
+    "died": "339 AH / 950 CE",
+    "works": [
+      {
+        "title": "Ara' Ahl al-Madinah al-Fadilah",
+        "size": 1
+      },
+      {
+        "title": "Al-Siyasah al-Madaniyyah",
+        "size": 1
+      },
+      {
+        "title": "Tahsil al-Sa'adah",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Jam' bayna Ra'yay al-Hakimayn Aflatun al-Ilahi wa Aristutalis",
+        "size": 0.5
+      },
+      {
+        "title": "Mabadi' Ara' Ahl al-Madinah al-Fadilah",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Milla wa Nusus Ukhra",
+        "size": 0.5
+      },
+      {
+        "title": "Fusul al-Madani",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Thamarat al-Mardiyyah fi Ba'd al-Risalat al-Farabiyyah",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Alfaz al-Musta'malah fi al-Mantiq",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Tawti'ah — Risalah fi ma Yanbaghi an Yuqaddama Qabla Ta'allum al-Falsafah",
+        "size": 0.2
+      },
+      {
+        "title": "Sharh al-Qiyas al-Saghir li-Aristutalis",
+        "size": 0.3
+      },
+      {
+        "title": "Sharh Kitab al-'Ibarah li-Aristutalis",
+        "size": 0.5
+      },
+      {
+        "title": "Sharh Kitab al-Jadal",
+        "size": 0.5
+      },
+      {
+        "title": "Sharh al-Burhan li-Aristutalis",
+        "size": 0.5
+      },
+      {
+        "title": "Kitab al-Tawti'ah fi al-Mantiq",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Madkhal ila al-Mantiq",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Qiyas al-Saghir",
+        "size": 0.3
+      },
+      {
+        "title": "Talkhis Nawamis Aflatun",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi al-'Aql",
+        "size": 0.3
+      },
+      {
+        "title": "Fi Ma'ani al-'Aql",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab al-Huruf",
+        "size": 0.5
+      },
+      {
+        "title": "Al-'Aql wa al-Ma'qul",
+        "size": 0.2
+      },
+      {
+        "title": "Ihsa' al-'Ulum",
+        "size": 0.5
+      },
+      {
+        "title": "Kitab al-Musiqa al-Kabir",
+        "size": 2
+      },
+      {
+        "title": "Kitab al-Musiqa al-Saghir",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi al-Musiqa",
+        "size": 0.2
+      },
+      {
+        "title": "Al-Da'awi al-Qalbiyyah",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi al-Faragh",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab Tahsil al-Sa'adah (second recension)",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah fi al-Mantiq — Kitab al-Alfaz",
+        "size": 0.2
+      },
+      {
+        "title": "Fusul Muntaza'ah",
+        "size": 0.3
+      },
+      {
+        "title": "Tahsil al-Sa'adah al-Siyasiyyah",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Siyasah fi al-Tadbir al-'Aqli",
+        "size": 0.2
+      }
+    ]
+  },
+  "al-kindi": {
+    "full-name": "Abu Yusuf Ya'qub ibn Ishaq al-Kindi",
+    "arabic-short-name": "الكندي",
+    "arabic-full-name": "أبو يوسف يعقوب بن إسحاق الكندي",
+    "died": "c. 256 AH / 873 CE",
+    "works": [
+      {
+        "title": "Fi al-Falsafah al-Ula",
+        "size": 0.3
+      },
+      {
+        "title": "Fi al-'Aql",
+        "size": 0.2
+      },
+      {
+        "title": "Fi Hudud al-Ashya' wa Rusumiha",
+        "size": 0.2
+      },
+      {
+        "title": "Fi Kammiyyat Kutub Aristutalis wa ma Yuhtaj ilayhi fi Tahsil al-Falsafah",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi Anna al-Falsafah la Tunawal illa bi-'Ilm al-Riyada",
+        "size": 0.2
+      },
+      {
+        "title": "Fi al-Mahiyyah allati la Tusamm wa Hiya al-Jins",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi al-Ibana 'an al-'Illah al-Fa'ilah al-Qariba li-al-Kawn wa al-Fasad",
+        "size": 0.2
+      },
+      {
+        "title": "Fi al-Madkhal al-Mantiq",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi Wahdaniyyat Allah wa Tunahhi Jism al-'Alam",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi al-Qiyas al-Mantiq",
+        "size": 0.2
+      },
+      {
+        "title": "Fi Tarkib al-A'dad",
+        "size": 0.2
+      },
+      {
+        "title": "Fi al-Adad al-Nisbah — Risalah fi al-Kammiyyat al-Mujarradah",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi Istikhrij al-Awtar fi al-Da'irah",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi Mawdu' al-Handasa",
+        "size": 0.2
+      },
+      {
+        "title": "Fi Annahu Yumkin an Takun Masafat bila Nihayah (infinity treatise)",
+        "size": 0.2
+      },
+      {
+        "title": "Fi al-Basariyyat",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi Ibsar al-Lawn al-Mara'i",
+        "size": 0.2
+      },
+      {
+        "title": "Fi Ikhtisar al-Nujum",
+        "size": 0.2
+      },
+      {
+        "title": "Fi al-Falak wa Nisbat al-Afalak ba'daha ila Ba'd",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi al-Jawhar allazi Tusamma Ambar (On Amber)",
+        "size": 0.2
+      },
+      {
+        "title": "Fi Marifat Quwwat al-Adwiyah al-Murakkabah",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi Anfal al-At'imah wa Quwwatiha",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi Asbab Burudat al-Atraf",
+        "size": 0.2
+      },
+      {
+        "title": "Fi Ithbat Darurah Maujudiyyah al-Jirm al-Falaki (On Necessity of Celestial Body)",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi al-Musiqa",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi Ajza' Khabariyyah fi al-Musiqa",
+        "size": 0.2
+      },
+      {
+        "title": "Al-Kimiya' (Alchemy critique treatises)",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi Ibtal Da'wa man Zama'a San'at al-Dhahab wa al-Fidda",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi Kamiyyah Kutub Aristutalis wa ma Yuhtaj ilayhi fi al-'Ulum",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi al-Hiyal li-Daf' al-Ahzan",
+        "size": 0.2
+      },
+      {
+        "title": "Fi al-Jawahir al-Khams",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi al-'Aql wa al-Nafs wa Wujud al-Harakah",
+        "size": 0.2
+      }
+    ]
+  },
+  "ibn-rushd": {
+    "full-name": "Abu al-Walid Muhammad ibn Ahmad ibn Rushd (Averroes)",
+    "arabic-short-name": "ابن رشد",
+    "arabic-full-name": "أبو الوليد محمد بن أحمد بن رشد",
+    "died": "595 AH / 1198 CE",
+    "works": [
+      {
+        "title": "Tahafut al-Tahafut",
+        "size": 2
+      },
+      {
+        "title": "Fasl al-Maqal fi ma bayn al-Hikmah wa al-Shari'ah min Ittisal",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Kashf 'an Manahij al-Adillah fi 'Aqa'id al-Millah",
+        "size": 0.5
+      },
+      {
+        "title": "Bidayat al-Mujtahid wa Nihayat al-Muqtasid",
+        "size": 3
+      },
+      {
+        "title": "Al-Kulliyyat fi al-Tibb",
+        "size": 3
+      },
+      {
+        "title": "Mukhtasar al-Mustasfa li-al-Ghazali fi Usul al-Fiqh",
+        "size": 1
+      },
+      {
+        "title": "De substantia orbis",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi al-Ittissal",
+        "size": 0.2
+      },
+      {
+        "title": "Maqalah fi al-'Aql",
+        "size": 0.2
+      },
+      {
+        "title": "Naqd Madhab Ibn Sina fi Inki'as al-Qadaya",
+        "size": 0.2
+      },
+      {
+        "title": "Jawami' Kutub Aristutalis fi al-Tabi'iyyat wa al-Ilahiyyat",
+        "size": 3
+      },
+      {
+        "title": "Sharh Urjuzat Ibn Sina fi al-Tibb",
+        "size": 0.5
+      },
+      {
+        "title": "Talkhis Jawami' al-Tibb li-Jalinus",
+        "size": 1
+      },
+      {
+        "title": "Tajrid al-Aqawil al-Daruriyyah min Sina'at al-Mantiq",
+        "size": 0.5
+      },
+      {
+        "title": "Talkhis Madkhal Furfuriyus",
+        "size": 0.3
+      },
+      {
+        "title": "Talkhis Kitab al-Maqulat",
+        "size": 0.5
+      },
+      {
+        "title": "Talkhis Kitab al-'Ibarah",
+        "size": 0.3
+      },
+      {
+        "title": "Talkhis Kitab al-Qiyas",
+        "size": 0.5
+      },
+      {
+        "title": "Talkhis Kitab al-Burhan",
+        "size": 0.5
+      },
+      {
+        "title": "Talkhis Kitab al-Jadal",
+        "size": 0.5
+      },
+      {
+        "title": "Talkhis Kitab al-Safsatah",
+        "size": 0.3
+      },
+      {
+        "title": "Talkhis Kitab al-Khitabah",
+        "size": 0.5
+      },
+      {
+        "title": "Talkhis Kitab al-Shi'r",
+        "size": 0.3
+      },
+      {
+        "title": "Sharh Kitab al-Qiyas li-Aristutalis",
+        "size": 1
+      },
+      {
+        "title": "Sharh Kitab al-Burhan",
+        "size": 1
+      },
+      {
+        "title": "Jawami' Kitab al-Sama' al-Tabi'i",
+        "size": 1
+      },
+      {
+        "title": "Jawami' Kitab al-Sama' wa al-'Alam",
+        "size": 0.5
+      },
+      {
+        "title": "Jawami' Kitab al-Kawn wa al-Fasad",
+        "size": 0.5
+      },
+      {
+        "title": "Jawami' Kitab al-Athar al-'Ulwiyyah",
+        "size": 0.5
+      },
+      {
+        "title": "Jawami' Kitab al-Nafs",
+        "size": 0.5
+      },
+      {
+        "title": "Jawami' Kitab al-Hayawan",
+        "size": 0.5
+      },
+      {
+        "title": "Jawami' Kitab al-Nabat",
+        "size": 0.3
+      },
+      {
+        "title": "Talkhis Kitab al-Sama' al-Tabi'i",
+        "size": 1
+      },
+      {
+        "title": "Talkhis Kitab al-Sama' wa al-'Alam",
+        "size": 1
+      },
+      {
+        "title": "Talkhis Kitab al-Kawn wa al-Fasad",
+        "size": 0.5
+      },
+      {
+        "title": "Talkhis Kitab al-Athar al-'Ulwiyyah",
+        "size": 0.5
+      },
+      {
+        "title": "Talkhis Kitab al-Nafs",
+        "size": 1
+      },
+      {
+        "title": "Talkhis Kitab al-Hayawan",
+        "size": 1
+      },
+      {
+        "title": "Sharh Kitab al-Sama' al-Tabi'i",
+        "size": 2
+      },
+      {
+        "title": "Sharh Kitab al-Sama' wa al-'Alam",
+        "size": 1
+      },
+      {
+        "title": "Sharh Kitab al-Nafs",
+        "size": 2
+      },
+      {
+        "title": "Talkhis ma Ba'd al-Tabi'ah",
+        "size": 1
+      },
+      {
+        "title": "Sharh ma Ba'd al-Tabi'ah",
+        "size": 4
+      },
+      {
+        "title": "Talkhis al-Jumhuriyyah li-Aflatun",
+        "size": 1
+      },
+      {
+        "title": "Talkhis al-Siyasah al-Madaniyyah li-Aflatun",
+        "size": 0.5
+      },
+      {
+        "title": "Talkhis Kitab al-Akhlaq li-Aristutalis",
+        "size": 0.5
+      },
+      {
+        "title": "Mukhtasar al-Majisti",
+        "size": 1
+      },
+      {
+        "title": "Risalah fi al-Falak",
+        "size": 0.3
+      },
+      {
+        "title": "Mas'alah fi Wujud Allah",
+        "size": 0.2
+      }
+    ]
+  },
+  "arabi": {
+    "full-name": "Muhyi al-Din Muhammad ibn Ali ibn 'Arabi al-Hatimi",
+    "arabic-short-name": "ابن عربي",
+    "arabic-full-name": "محيي الدين محمد بن علي بن عربي الحاتمي",
+    "died": "638 AH / 1240 CE",
+    "works": [
+      {
+        "title": "Al-Futuhat al-Makkiyyah",
+        "size": 37
+      },
+      {
+        "title": "Fusus al-Hikam",
+        "size": 1
+      },
+      {
+        "title": "Tarjuman al-Ashwaq",
+        "size": 0.5
+      },
+      {
+        "title": "Dhakha'ir al-A'laq",
+        "size": 1
+      },
+      {
+        "title": "Mawaqif al-Nujum",
+        "size": 0.3
+      },
+      {
+        "title": "Mishkat al-Anwar",
+        "size": 0.3
+      },
+      {
+        "title": "Kitab al-Isra' ila al-Maqam al-Asra",
+        "size": 0.5
+      },
+      {
+        "title": "Ruh al-Quds",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Durrah al-Fakhirah",
+        "size": 0.3
+      },
+      {
+        "title": "Hilyat al-Abdal",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Tadbirat al-Ilahiyyah",
+        "size": 0.5
+      },
+      {
+        "title": "Insha' al-Dawa'ir",
+        "size": 0.3
+      },
+      {
+        "title": "Muhadarat al-Abrar wa Musamarat al-Akhyar",
+        "size": 2
+      },
+      {
+        "title": "'Uqlat al-Mustawfiz",
+        "size": 0.3
+      },
+      {
+        "title": "Ayyam al-Sha'n",
+        "size": 0.5
+      },
+      {
+        "title": "Kitab al-Ba'",
+        "size": 0.2
+      },
+      {
+        "title": "Mashahid al-Asrar al-Qudsiyyah",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Futuhat al-Makkiyyah",
+        "size": 37
+      },
+      {
+        "title": "Divan Ibn 'Arabi",
+        "size": 2
+      },
+      {
+        "title": "Kitab al-'Abadilah",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah al-Anwar",
+        "size": 0.3
+      },
+      {
+        "title": "Kitab al-Isra' ila al-Maqam al-Asra (Night Journey)",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Tadbir al-Ilahi (Divine Governance)",
+        "size": 0.3
+      },
+      {
+        "title": "Kitab al-Alif (Book of Alif)",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab al-Mim wa al-Waw wa al-Nun",
+        "size": 0.2
+      },
+      {
+        "title": "Shajarat al-Kawn (Tree of Being)",
+        "size": 0.3
+      },
+      {
+        "title": "Kitab al-Jalal wa al-Jamal",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab al-Tajaliyyat al-Ilahiyyah",
+        "size": 0.5
+      },
+      {
+        "title": "Kitab Insha' al-Dawa'ir al-Ihataliyyah",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Futuhat al-Makkiyyah — Bab al-Asrar (Vol. 1, selected chapters)",
+        "size": 5
+      },
+      {
+        "title": "Kitab al-Isra' ila Maqam al-Asra",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Diwan al-Kabir (Divan Ibn 'Arabi, complete)",
+        "size": 2
+      },
+      {
+        "title": "Kitab al-Yaqin",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab al-Alif",
+        "size": 0.2
+      },
+      {
+        "title": "Shajarat al-Kawn",
+        "size": 0.3
+      },
+      {
+        "title": "Kitab al-Fana' fi al-Mushahada",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab al-Azal",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab al-Tadbir al-Ilahi fi al-Islahat al-Insaniyyah",
+        "size": 0.3
+      }
+    ]
+  },
+  "ibn-sina": {
+    "full-name": "Abu Ali al-Husayn ibn Abd Allah ibn Sina (Avicenna)",
+    "arabic-short-name": "ابن سينا",
+    "arabic-full-name": "أبو علي الحسين بن عبد الله بن سينا",
+    "died": "428 AH / 1037 CE",
+    "works": [
+      {
+        "title": "Kitab al-Shifa' — al-Mantiq (Logic)",
+        "size": 4
+      },
+      {
+        "title": "Kitab al-Shifa' — al-Tabi'iyyat (Natural Sciences)",
+        "size": 5
+      },
+      {
+        "title": "Kitab al-Shifa' — al-Riyaddiyyat (Mathematics)",
+        "size": 3
+      },
+      {
+        "title": "Kitab al-Shifa' — al-Ilahiyyat (Metaphysics)",
+        "size": 4
+      },
+      {
+        "title": "Al-Qanun fi al-Tibb",
+        "size": 14
+      },
+      {
+        "title": "Kitab al-Najat",
+        "size": 3
+      },
+      {
+        "title": "Kitab al-Isharat wa al-Tanbihat",
+        "size": 2
+      },
+      {
+        "title": "Danishnama-yi 'Ala'i (Persian)",
+        "size": 1
+      },
+      {
+        "title": "Al-Qiyas — Mantiq al-Shifa'",
+        "size": 1
+      },
+      {
+        "title": "Al-Jadal — Mantiq al-Shifa'",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Khataba — Mantiq al-Shifa'",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Shi'r — Mantiq al-Shifa'",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Maqulat — Mantiq al-Shifa'",
+        "size": 0.5
+      },
+      {
+        "title": "Al-'Ibarah — Mantiq al-Shifa'",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Burhan — Mantiq al-Shifa'",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Safsatah — Mantiq al-Shifa'",
+        "size": 0.3
+      },
+      {
+        "title": "Madkhal ila al-Mantiq",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Sama' al-Tabi'i — Tabi'iyyat al-Shifa'",
+        "size": 1
+      },
+      {
+        "title": "Al-Sama' wa al-'Alam — Tabi'iyyat al-Shifa'",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Kawn wa al-Fasad — Tabi'iyyat al-Shifa'",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Af'al wa al-Infi'alat — Tabi'iyyat al-Shifa'",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Hayawan — Tabi'iyyat al-Shifa'",
+        "size": 2
+      },
+      {
+        "title": "Al-Nabat — Tabi'iyyat al-Shifa'",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Nafs — Tabi'iyyat al-Shifa'",
+        "size": 1
+      },
+      {
+        "title": "Al-Athar al-'Ulwiyyah — Tabi'iyyat al-Shifa'",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Ma'adin wa al-Athar al-Samawiyyah — Tabi'iyyat al-Shifa'",
+        "size": 0.5
+      },
+      {
+        "title": "Usul al-Handasa wa al-Hisab — Riyaddiyyat al-Shifa'",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Hay'ah — Riyaddiyyat al-Shifa'",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Musiqa — Riyaddiyyat al-Shifa'",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Arithmatiqiya — Riyaddiyyat al-Shifa'",
+        "size": 0.3
+      },
+      {
+        "title": "Mukhtasar al-Majisti",
+        "size": 0.5
+      },
+      {
+        "title": "Kitab al-Mabda' wa al-Ma'ad",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah fi al-Nafs",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi al-'Ishq",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi Ithbat al-Nubuwwat",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi Aqsam al-'Ulum al-'Aqliyyah",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab al-Hudud",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi al-Sa'adah",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi al-Quwwah al-Insaniyyah wa Idrakatuha",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi Ma'rifat al-Nafs al-Natiqah",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah Adhawiyyah fi al-Ma'ad",
+        "size": 0.3
+      },
+      {
+        "title": "Mantiq al-Mashriqiyyin",
+        "size": 0.5
+      },
+      {
+        "title": "Kitab al-Inbat",
+        "size": 0.3
+      },
+      {
+        "title": "Fi Aqsam al-'Ulum",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi al-Mu'ada",
+        "size": 0.2
+      },
+      {
+        "title": "Fi al-Ajram al-'Ulwiyyah",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi al-Hudud wa al-Rusum",
+        "size": 0.2
+      },
+      {
+        "title": "Maqalah fi al-Nafs",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah Burhan al-Siddiqin fi Ithbat Wujud Allah",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab al-Musiqa al-Kabir (section of Shifa')",
+        "size": 0.5
+      },
+      {
+        "title": "Fi Naqd al-Kimiya'",
+        "size": 0.2
+      },
+      {
+        "title": "Hayy ibn Yaqzan (Arabic)",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah al-Tair",
+        "size": 0.1
+      },
+      {
+        "title": "Al-Urjuzah fi al-Tibb",
+        "size": 0.3
+      },
+      {
+        "title": "Salaman wa Absal (Persian poem, narrative)",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Qanun fi al-Tibb — Maqalah fi al-Adwiyah al-Qalbiyyah",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Qanun fi al-Tibb — Kitab al-Adwiyah al-Mufradah (Vol. 2)",
+        "size": 2
+      },
+      {
+        "title": "Risalah fi al-Fasd",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi al-Nabad",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi al-Bawl",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi Daf' al-Madar al-Kulliyyah 'an al-Abdan",
+        "size": 0.2
+      },
+      {
+        "title": "Maqalah fi al-Kawlanj",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi Ta'thir al-Musiqa fi al-Nafs wa al-Badan",
+        "size": 0.2
+      },
+      {
+        "title": "Danish Namah-yi 'Ala'i — Tabiat (Persian physics section)",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah-yi Mantiq (Persian logic treatise)",
+        "size": 0.3
+      },
+      {
+        "title": "Maqamat al-'Arifin (Persian mystical stations)",
+        "size": 0.3
+      },
+      {
+        "title": "Correspondence with al-Biruni (18 extant letters on philosophy, astronomy, physics)",
+        "size": 0.5
+      },
+      {
+        "title": "Mukatabat Ibn Sina ma'a Bahmanyar (philosophical letters)",
+        "size": 0.3
+      }
+    ]
+  },
+  "khwarizmi": {
+    "full-name": "Muhammad ibn Musa al-Khwarizmi",
+    "arabic-short-name": "الخوارزمي",
+    "arabic-full-name": "أبو عبد الله محمد بن موسى الخوارزمي",
+    "died": "c. 235 AH / 850 CE",
+    "works": [
+      {
+        "title": "Al-Kitab al-Mukhtasar fi Hisab al-Jabr wa al-Muqabalah",
+        "size": 1
+      },
+      {
+        "title": "Kitab al-Hisab al-Hindi",
+        "size": 0.5
+      },
+      {
+        "title": "Kitab Surat al-Ard",
+        "size": 2
+      },
+      {
+        "title": "Al-Zij al-Sindhind",
+        "size": 2
+      },
+      {
+        "title": "Kitab al-Ta'rikh",
+        "size": 0.3
+      },
+      {
+        "title": "Kitab Istikraj Ta'rikh al-Yahud",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi al-Kura al-Dhat al-Karsiyyah (possibly extant)",
+        "size": 0.2
+      }
+    ]
+  },
+  "al-biruni": {
+    "full-name": "Abu Rayhan Muhammad ibn Ahmad al-Biruni",
+    "arabic-short-name": "البيروني",
+    "arabic-full-name": "أبو ريحان محمد بن أحمد البيروني",
+    "died": "c. 442 AH / 1048 CE",
+    "works": [
+      {
+        "title": "Al-Qanun al-Mas'udi",
+        "size": 11
+      },
+      {
+        "title": "Kitab al-Hind",
+        "size": 4
+      },
+      {
+        "title": "Al-Athar al-Baqiyah 'an al-Qurun al-Khaliyah",
+        "size": 3
+      },
+      {
+        "title": "Al-Tafhim li-Awa'il Sina'at al-Tanjim",
+        "size": 1
+      },
+      {
+        "title": "Kitab al-Jamahir fi Ma'rifat al-Jawahir",
+        "size": 2
+      },
+      {
+        "title": "Maqalid 'Ilm al-Hay'ah",
+        "size": 1
+      },
+      {
+        "title": "Risalah fi Fihrist Kutub al-Razi",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab al-Saydanah",
+        "size": 2
+      },
+      {
+        "title": "Al-Zij al-Biruni",
+        "size": 2
+      },
+      {
+        "title": "Risalah fi Tahdid Nihayat al-Amakin",
+        "size": 0.5
+      },
+      {
+        "title": "Correspondence with Ibn Sina",
+        "size": 0.3
+      },
+      {
+        "title": "Fi Iktishab al-Awtar",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Tanbih 'ala Sina'at al-Tamwih",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi Mawdu' al-'Ilm al-Tabiy'i",
+        "size": 0.2
+      },
+      {
+        "title": "Maqalah fi Istikhrij al-Awtar (Chords)",
+        "size": 0.3
+      },
+      {
+        "title": "Kitab al-Masa'il al-Handasiyyah (Geometric problems)",
+        "size": 0.3
+      },
+      {
+        "title": "Maqalid 'Ilm al-Falak (Keys to Astronomy)",
+        "size": 0.5
+      },
+      {
+        "title": "Kitab al-Tafhim li-Awa'il Sina'at al-Tanjim (full Persian version)",
+        "size": 1
+      },
+      {
+        "title": "Risalah fi al-Nisab allati bayn al-Dhahab wa al-Fidda fi al-Hajm",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi Tahdid Nihayat al-Amakin li-Tashih Masafat al-Masakin (Geodesy)",
+        "size": 0.5
+      },
+      {
+        "title": "Kitab al-Tanbih 'ala Sina'at al-Wahm (On Illusory Craft)",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi Istikhrij al-Awtar fi al-Da'irah bi-Khawass al-Khatth al-Munhani",
+        "size": 0.3
+      },
+      {
+        "title": "Maqalid 'Ilm al-Hay'ah (companion to al-Qanun)",
+        "size": 0.5
+      },
+      {
+        "title": "Kitab fi Ifrad al-Maqal fi Amr al-Azlal (On Shadows)",
+        "size": 0.5
+      },
+      {
+        "title": "Ghurrat al-Zijat (summary of zijes, partial)",
+        "size": 0.3
+      },
+      {
+        "title": "Fi Kayfiyyat al-Ru'ya (On Vision)",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi al-Nasab allati bayn al-Dhahabiyyin wa al-Fidd'iyyin",
+        "size": 0.2
+      }
+    ]
+  },
+  "al-razi": {
+    "full-name": "Abu Bakr Muhammad ibn Zakariyya al-Razi (Rhazes)",
+    "arabic-short-name": "الرازي",
+    "arabic-full-name": "أبو بكر محمد بن زكريا الرازي",
+    "died": "313 AH / 925 CE",
+    "works": [
+      {
+        "title": "Kitab al-Hawi fi al-Tibb",
+        "size": 23
+      },
+      {
+        "title": "Al-Mansuri fi al-Tibb",
+        "size": 3
+      },
+      {
+        "title": "Kitab al-Jadari wa al-Hasba",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Shukuk 'ala Jalinus",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Tibb al-Ruhani",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Sira al-Falsafiyyah",
+        "size": 0.3
+      },
+      {
+        "title": "Kitab al-Asrar",
+        "size": 1
+      },
+      {
+        "title": "Sirr al-Asrar",
+        "size": 0.5
+      },
+      {
+        "title": "Maqalah fi al-Baras",
+        "size": 0.2
+      },
+      {
+        "title": "Bustan al-Tabib",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Shukuk 'ala Aristutalis",
+        "size": 0.2
+      },
+      {
+        "title": "Maqalah fi ma Ba'd al-Tabi'ah",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab al-Kulliyat",
+        "size": 1
+      },
+      {
+        "title": "Fi Naqd al-Tibb",
+        "size": 0.3
+      },
+      {
+        "title": "Maqalah fi al-Farq bayn al-'Ayn al-Wara' wa al-Ramad",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab al-Jami' al-Kabir (partially extant)",
+        "size": 1
+      },
+      {
+        "title": "Risalah fi al-Judari wa al-Hasba (additional treatise)",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab al-Hawi fi al-Tibb — Maqalah fi al-'Ayn (Eye diseases section)",
+        "size": 0.5
+      },
+      {
+        "title": "Maqalah fi al-Hasat fi al-Kulah wa al-Mathana (On Kidney Stones)",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi al-Khamr wa al-Nabidh",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab al-Diryaq al-Kabir (On Theriac)",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi al-Muwarak wa al-Amraz al-Mufariqa (On Epidemics)",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab fi al-Radd 'ala al-Mutakallimin (Against Theologians)",
+        "size": 0.3
+      },
+      {
+        "title": "Maqalah fi Annahu Laisa li-Mariz Istikhrij al-Talib (On Medical Prognosis)",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab al-Fakhir fi al-Akhlaq (On Ethics)",
+        "size": 0.3
+      },
+      {
+        "title": "Kitab Manafi' al-Aghdhiyah wa Daf' Madariha (On Foods)",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah fi al-Jidri al-Saghir (On Chickenpox)",
+        "size": 0.2
+      }
+    ]
+  },
+  "jabir-ibn-hayyan": {
+    "full-name": "Abu Musa Jabir ibn Hayyan",
+    "arabic-short-name": "جابر",
+    "arabic-full-name": "أبو موسى جابر بن حيان",
+    "died": "c. 200 AH / 815 CE",
+    "works": [
+      {
+        "title": "Kitab al-Kimiya'",
+        "size": 0.5
+      },
+      {
+        "title": "Kitab al-Sab'in",
+        "size": 2
+      },
+      {
+        "title": "Kitab al-Mizan",
+        "size": 0.5
+      },
+      {
+        "title": "Kitab al-Mawazin",
+        "size": 2
+      },
+      {
+        "title": "Kitab al-Rahmah",
+        "size": 0.3
+      },
+      {
+        "title": "Kitab al-Tajmi'",
+        "size": 0.3
+      },
+      {
+        "title": "Kitab al-Khamsin",
+        "size": 3
+      },
+      {
+        "title": "Kitab al-Ustuqus al-Uss",
+        "size": 0.5
+      },
+      {
+        "title": "Kitab Ikhraj ma fi al-Quwwah ila al-Fi'l",
+        "size": 0.3
+      },
+      {
+        "title": "Corpus Jabirianum",
+        "size": 10
+      },
+      {
+        "title": "Kitab al-Hudud (Definitions)",
+        "size": 0.3
+      },
+      {
+        "title": "Kitab al-Bayan (Elucidation)",
+        "size": 0.3
+      }
+    ]
+  },
+  "al-zahrawi": {
+    "full-name": "Abu al-Qasim Khalaf ibn Abbas al-Zahrawi (Abulcasis)",
+    "arabic-short-name": "الزهراوي",
+    "arabic-full-name": "أبو القاسم خلف بن عباس الزهراوي",
+    "died": "c. 404 AH / 1013 CE",
+    "works": [
+      {
+        "title": "Kitab al-Tasrif liman 'Ajaza 'an al-Ta'lif",
+        "size": 30
+      },
+      {
+        "title": "Maqalah fi Sina'at al-Kihy",
+        "size": 0.5
+      },
+      {
+        "title": "Kitab al-Tasrif — Maqalah al-Thaminah wa al-'Ishrun (Surgery, extracted)",
+        "size": 1
+      },
+      {
+        "title": "Kitab al-Tasrif — Maqalah fi al-Adwiyah al-Mufradah (Simples, extracted)",
+        "size": 1
+      }
+    ]
+  },
+  "haytham": {
+    "full-name": "Abu Ali al-Hasan ibn al-Hasan ibn al-Haytham (Alhazen)",
+    "arabic-short-name": "ابن الهيثم",
+    "arabic-full-name": "أبو علي الحسن بن الحسن بن الهيثم",
+    "died": "c. 430 AH / 1040 CE",
+    "works": [
+      {
+        "title": "Kitab al-Manazir",
+        "size": 7
+      },
+      {
+        "title": "Al-Shukuk 'ala Batlamyus",
+        "size": 0.5
+      },
+      {
+        "title": "Maqalah fi al-Daw'",
+        "size": 0.3
+      },
+      {
+        "title": "Maqalah fi Hall Shukuk Kitab Uqlidis fi al-Usul",
+        "size": 0.3
+      },
+      {
+        "title": "Maqalah fi Suwar al-Kusufat",
+        "size": 0.3
+      },
+      {
+        "title": "Maqalah fi al-Hala wa Qaws Quzah",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi al-Makan",
+        "size": 0.2
+      },
+      {
+        "title": "Maqalah fi al-Kura al-Muharriqa",
+        "size": 0.2
+      },
+      {
+        "title": "Maqalah fi al-Maraya al-Muhriqah bi al-Dawa'ir",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi al-Rudud wa al-Infisal",
+        "size": 0.3
+      },
+      {
+        "title": "Maqalah fi al-Muthallath al-Mutasawi al-Adla'",
+        "size": 0.2
+      },
+      {
+        "title": "Muqaddimah fi al-Hisab",
+        "size": 0.2
+      },
+      {
+        "title": "Al-Hay'a",
+        "size": 0.5
+      },
+      {
+        "title": "Maqalah fi Ruyat al-Kawakib",
+        "size": 0.2
+      },
+      {
+        "title": "Maqalah fi al-Qarasun",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi al-Makanu wa al-Zaman",
+        "size": 0.2
+      },
+      {
+        "title": "Maqalah fi al-Dawhar al-Muthallath (Triangular prism)",
+        "size": 0.2
+      },
+      {
+        "title": "Maqalah fi Wudu' al-Qamar (Appearance of Moon)",
+        "size": 0.2
+      },
+      {
+        "title": "Maqalah fi al-At'imah (On Food, fragment)",
+        "size": 0.2
+      },
+      {
+        "title": "Maqalah fi Hall Shukuk al-Hayat (On Celestial Motions)",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi al-Dhaw' wa al-Zur (On Light and Shadow)",
+        "size": 0.2
+      }
+    ]
+  },
+  "al-tusi": {
+    "full-name": "Nasir al-Din Muhammad ibn Muhammad al-Tusi",
+    "arabic-short-name": "الطوسي",
+    "arabic-full-name": "نصير الدين محمد بن محمد الطوسي",
+    "died": "672 AH / 1274 CE",
+    "works": [
+      {
+        "title": "Al-Tadhkirah fi 'Ilm al-Hay'ah",
+        "size": 2
+      },
+      {
+        "title": "Tahrir al-Majisti",
+        "size": 4
+      },
+      {
+        "title": "Akhlaq-i Nasiri",
+        "size": 2
+      },
+      {
+        "title": "Tajrid al-I'tiqad",
+        "size": 1
+      },
+      {
+        "title": "Sharh al-Isharat wa al-Tanbihat",
+        "size": 4
+      },
+      {
+        "title": "Kitab al-Shakl al-Qatta'",
+        "size": 1
+      },
+      {
+        "title": "Al-Zij al-Ilkhani",
+        "size": 3
+      },
+      {
+        "title": "Matla' al-Anwar",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah-yi Mu'iniyyah",
+        "size": 0.5
+      },
+      {
+        "title": "Awsaf al-Ashraf",
+        "size": 0.3
+      },
+      {
+        "title": "Rawdat al-Taslim",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Fusul",
+        "size": 0.3
+      },
+      {
+        "title": "Tahrir Usul Uqlidis",
+        "size": 2
+      },
+      {
+        "title": "Al-Mutawassitat",
+        "size": 3
+      },
+      {
+        "title": "Risalah dar Jabr va Muqabalah",
+        "size": 0.3
+      },
+      {
+        "title": "Sayr wa Suluk",
+        "size": 0.2
+      },
+      {
+        "title": "Correspondence with scholars",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah fi al-Mutawassitat (Middle books, intro)",
+        "size": 0.3
+      },
+      {
+        "title": "Zubdat al-Idrak fi Hay'at al-Aflak (summary astronomy)",
+        "size": 0.5
+      },
+      {
+        "title": "Sharh al-Tanbih li-Ibn Sina",
+        "size": 1
+      },
+      {
+        "title": "Asas al-Iqtibas (Persian, logic)",
+        "size": 1
+      },
+      {
+        "title": "Risalah Mu'iniyyah dar Hay'at (Persian)",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah fi al-Qaws wa al-Quzah (On the Rainbow)",
+        "size": 0.2
+      },
+      {
+        "title": "Tajrid al-Mantiq",
+        "size": 0.5
+      },
+      {
+        "title": "Qawa'id al-'Aqa'id (Kalam)",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah fi Hall Mushkilat al-Isharat (on Ibn Sina)",
+        "size": 0.5
+      },
+      {
+        "title": "Talkhis al-Muhassal (abridgment of al-Razi)",
+        "size": 1
+      },
+      {
+        "title": "Risalah fi Ithbat al-'Aql al-Fa''al",
+        "size": 0.2
+      },
+      {
+        "title": "Sharh al-Qanun al-Mas'udi (astronomical commentary)",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah fi al-Istikhra' li-Ma'rifat al-Zahira al-Falakiyyah",
+        "size": 0.3
+      }
+    ]
+  },
+  "al-battani": {
+    "full-name": "Abu Abd Allah Muhammad ibn Jabir al-Battani (Albategnius)",
+    "arabic-short-name": "البتاني",
+    "arabic-full-name": "أبو عبد الله محمد بن جابر البتاني",
+    "died": "317 AH / 929 CE",
+    "works": [
+      {
+        "title": "Al-Zij al-Sabi'",
+        "size": 4
+      },
+      {
+        "title": "Sharh Arba' Maqalat Batlamyus",
+        "size": 1
+      },
+      {
+        "title": "Risalah fi Taqdir al-Ittisalat al-Falakiyyah",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab Ma'rifat Matali' al-Buruj (Rising signs, fragment)",
+        "size": 0.2
+      }
+    ]
+  },
+  "thabit-ibn-qurra": {
+    "full-name": "Thabit ibn Qurra al-Harrani",
+    "arabic-short-name": "ثابت بن قرة",
+    "arabic-full-name": "ثابت بن قرة الحراني",
+    "died": "288 AH / 901 CE",
+    "works": [
+      {
+        "title": "Kitab al-Mafrufat",
+        "size": 0.2
+      },
+      {
+        "title": "Fi Sifat al-Wazn",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab fi al-Mustawiyat",
+        "size": 0.3
+      },
+      {
+        "title": "Maqalah fi Misahat al-Ashkal al-Mujassimah",
+        "size": 0.3
+      },
+      {
+        "title": "Tahrir Kitab al-Ustuqussat li-Uqlidis",
+        "size": 1
+      },
+      {
+        "title": "Fi Miqyas al-Rih",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab al-Mafrudat",
+        "size": 0.3
+      },
+      {
+        "title": "Maqalah fi al-Shakl al-Maqtu'",
+        "size": 0.3
+      },
+      {
+        "title": "Kitab fi al-Hay'ah",
+        "size": 0.3
+      },
+      {
+        "title": "Maqalah fi al-Haraka",
+        "size": 0.2
+      },
+      {
+        "title": "Translations from Greek",
+        "size": 5
+      },
+      {
+        "title": "Kitab fi Khawass al-A'dad",
+        "size": 0.3
+      },
+      {
+        "title": "Maqalah fi al-Adad al-Mutahabba (Amicable numbers, second text)",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi Masa'il al-'Adad (Number problems)",
+        "size": 0.2
+      }
+    ]
+  },
+  "al-zarqali": {
+    "full-name": "Abu Ishaq Ibrahim ibn Yahya al-Zarqali (Arzachel)",
+    "arabic-short-name": "الزرقالي",
+    "arabic-full-name": "أبو إسحاق إبراهيم بن يحيى الزرقالي",
+    "died": "493 AH / 1100 CE",
+    "works": [
+      {
+        "title": "Al-Zij al-Toledano",
+        "size": 4
+      },
+      {
+        "title": "Risalah fi Harakat al-Iqbal wa al-Idbar",
+        "size": 0.3
+      },
+      {
+        "title": "Kitab fi Sina'at al-Asturlab",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah fi al-Safihah",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Zij al-Zarqali",
+        "size": 2
+      },
+      {
+        "title": "Treatise on the mean motion of the sun",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi al-'Amal bi al-Safihah al-Zarqaliyya (Zarqali plate)",
+        "size": 0.3
+      }
+    ]
+  },
+  "ibn-zuhr": {
+    "full-name": "Abu Marwan Abd al-Malik ibn Abi al-'Ala' ibn Zuhr (Avenzoar)",
+    "arabic-short-name": "ابن زهر",
+    "arabic-full-name": "أبو مروان عبد الملك بن أبي العلاء بن زهر",
+    "died": "557 AH / 1162 CE",
+    "works": [
+      {
+        "title": "Kitab al-Taysir fi al-Mudawat wa al-Tadbir",
+        "size": 2
+      },
+      {
+        "title": "Kitab al-Iqtisad fi Islah al-Anfus wa al-Ajsad",
+        "size": 1
+      },
+      {
+        "title": "Kitab al-Aghdhiyah",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah fi 'Ilal al-Kilay",
+        "size": 0.2
+      },
+      {
+        "title": "Maqalah fi 'Ilal al-Kulah (Kidney complaints)",
+        "size": 0.2
+      }
+    ]
+  },
+  "ibn-al-nafis": {
+    "full-name": "Ala al-Din Abu al-Hasan Ali ibn Abi Hazm al-Qarshi (Ibn al-Nafis)",
+    "arabic-short-name": "ابن النفيس",
+    "arabic-full-name": "علاء الدين أبو الحسن علي بن أبي حزم القرشي",
+    "died": "687 AH / 1288 CE",
+    "works": [
+      {
+        "title": "Sharh Tashrih al-Qanun",
+        "size": 3
+      },
+      {
+        "title": "Al-Shamil fi al-Sina'ah al-Tibbiyyah",
+        "size": 80
+      },
+      {
+        "title": "Al-Mujiz fi al-Tibb",
+        "size": 2
+      },
+      {
+        "title": "Sharh al-Fusul li-Buqrat",
+        "size": 2
+      },
+      {
+        "title": "Risalat Fadil ibn Natiq",
+        "size": 0.3
+      },
+      {
+        "title": "Sharh Masa'il Hunayn",
+        "size": 1
+      },
+      {
+        "title": "Sharh al-Hidayah li-Ibn Sina",
+        "size": 2
+      },
+      {
+        "title": "Kitab al-Mukhtar fi al-Aghdhiyah",
+        "size": 0.5
+      },
+      {
+        "title": "Sharh Tabi'iyyat al-Qanun (Commentary on Natural Sciences section)",
+        "size": 2
+      },
+      {
+        "title": "Risalah fi al-Badan wa al-Nafs",
+        "size": 0.3
+      }
+    ]
+  },
+  "al-jazari": {
+    "full-name": "Badi' al-Zaman Abu al-'Izz Ismail ibn al-Razzaz al-Jazari",
+    "arabic-short-name": "الجزري",
+    "arabic-full-name": "بديع الزمان أبو العز إسماعيل بن الرزاز الجزري",
+    "died": "c. 602 AH / 1206 CE",
+    "works": [
+      {
+        "title": "Al-Jami' bayna al-'Ilm wa al-'Amal al-Nafi' fi Sina'at al-Hiyal",
+        "size": 2
+      },
+      {
+        "title": "Risalah fi 'Ilm al-Hiyal (companion treatise, partial)",
+        "size": 0.5
+      }
+    ]
+  },
+  "al-idrisi": {
+    "full-name": "Abu Abd Allah Muhammad ibn Muhammad al-Idrisi",
+    "arabic-short-name": "الإدريسي",
+    "arabic-full-name": "أبو عبد الله محمد بن محمد الإدريسي",
+    "died": "c. 560 AH / 1165 CE",
+    "works": [
+      {
+        "title": "Nuzhat al-Mushtaq fi Ikhtiraq al-Afaq",
+        "size": 4
+      },
+      {
+        "title": "Uns al-Muhaj wa Rawd al-Furaj",
+        "size": 2
+      },
+      {
+        "title": "Kitab al-Jami' li-Sifat Ashtat al-Nabat",
+        "size": 1
+      },
+      {
+        "title": "Risalah fi Sina'at al-Dawiyah (On Pharmacological Practice)",
+        "size": 0.5
+      }
+    ]
+  },
+  "al-masudi": {
+    "full-name": "Abu al-Hasan Ali ibn al-Husayn al-Mas'udi",
+    "arabic-short-name": "المسعودي",
+    "arabic-full-name": "أبو الحسن علي بن الحسين المسعودي",
+    "died": "345 AH / 956 CE",
+    "works": [
+      {
+        "title": "Muruj al-Dhahab wa Ma'adin al-Jawhar",
+        "size": 5
+      },
+      {
+        "title": "Al-Tanbih wa al-Ishraf",
+        "size": 1
+      },
+      {
+        "title": "Risalah fi Awa'il al-Tarikh",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi Awa'il al-Tarikh (extended fragment)",
+        "size": 0.3
+      }
+    ]
+  },
+  "al-farghani": {
+    "full-name": "Abu al-Abbas Ahmad ibn Muhammad ibn Kathir al-Farghani (Alfraganus)",
+    "arabic-short-name": "الفرغاني",
+    "arabic-full-name": "أبو العباس أحمد بن محمد الفرغاني",
+    "died": "c. 247 AH / 861 CE",
+    "works": [
+      {
+        "title": "Kitab fi Harakat al-Samawiyyah wa Jawami' 'Ilm al-Nujum",
+        "size": 1
+      },
+      {
+        "title": "Jawami' 'Ilm al-Nujum wa Usul al-Harakat al-Samawiyyah",
+        "size": 1
+      },
+      {
+        "title": "Kitab al-Fusul al-Thalathin",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah fi al-Asturlab",
+        "size": 0.3
+      },
+      {
+        "title": "Maqalah fi al-Hay'ah al-Falakiyyah (short tract)",
+        "size": 0.2
+      }
+    ]
+  },
+  "al-khazini": {
+    "full-name": "Abu al-Fath Abd al-Rahman al-Khazini",
+    "arabic-short-name": "الخازني",
+    "arabic-full-name": "أبو الفتح عبد الرحمن الخازني",
+    "died": "c. 515 AH / 1121 CE",
+    "works": [
+      {
+        "title": "Kitab Mizan al-Hikmah",
+        "size": 2
+      },
+      {
+        "title": "Al-Zij al-Mu'tabar al-Sanjari",
+        "size": 2
+      },
+      {
+        "title": "Risalah fi al-Alat",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi al-Alat al-Wazn (Weighing instruments)",
+        "size": 0.3
+      }
+    ]
+  },
+  "ibn-sahl": {
+    "full-name": "Abu Sa'd al-'Ala' ibn Sahl",
+    "arabic-short-name": "ابن سهل",
+    "arabic-full-name": "أبو سعد العلاء بن سهل",
+    "died": "c. 384 AH / 1000 CE",
+    "works": [
+      {
+        "title": "Fi al-'Ajala al-Muhriqah",
+        "size": 0.3
+      },
+      {
+        "title": "Fi al-Ajsam al-Mutasharri'ah",
+        "size": 0.3
+      },
+      {
+        "title": "Maqalah fi al-Maraya al-Muhriqah bi al-Qata'",
+        "size": 0.2
+      },
+      {
+        "title": "Maqalah fi al-Zawaya al-Munakirah (Refracted angles)",
+        "size": 0.2
+      }
+    ]
+  },
+  "al-qushji": {
+    "full-name": "Ali ibn Muhammad al-Qushji",
+    "arabic-short-name": "القوشجي",
+    "arabic-full-name": "علي بن محمد القوشجي",
+    "died": "879 AH / 1474 CE",
+    "works": [
+      {
+        "title": "Sharh al-Tajrid",
+        "size": 2
+      },
+      {
+        "title": "Risalah fi al-Hay'ah",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah al-Fathiyyah fi 'Ilm al-Hay'ah",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah fi al-Hisab",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi Hall Ishkal al-Qamar",
+        "size": 0.3
+      },
+      {
+        "title": "Sharh al-Zij al-Ulughbegi",
+        "size": 1
+      },
+      {
+        "title": "Al-Muhammadiyya fi al-Hisab (Arithmetic for Muhammad II)",
+        "size": 0.3
+      }
+    ]
+  },
+  "al-bitruji": {
+    "full-name": "Abu Ishaq Nur al-Din al-Bitruji (Alpetragius)",
+    "arabic-short-name": "البطروجي",
+    "arabic-full-name": "أبو إسحاق نور الدين البطروجي",
+    "died": "c. 600 AH / 1204 CE",
+    "works": [
+      {
+        "title": "Kitab fi al-Hay'ah",
+        "size": 1
+      }
+    ]
+  },
+  "ibn-al-shatir": {
+    "full-name": "Ala al-Din Abu al-Hasan Ali ibn Ibrahim ibn al-Shatir",
+    "arabic-short-name": "ابن الشاطر",
+    "arabic-full-name": "علاء الدين أبو الحسن علي بن إبراهيم بن الشاطر",
+    "died": "777 AH / 1375 CE",
+    "works": [
+      {
+        "title": "Nihayat al-Sul fi Tashih al-Usul",
+        "size": 1
+      },
+      {
+        "title": "Al-Zij al-Jadid",
+        "size": 2
+      },
+      {
+        "title": "Risalah fi Wad' al-Asturlab",
+        "size": 0.3
+      },
+      {
+        "title": "Maqalah fi al-Amal bi al-Asturlab",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Naf' al-'Amm fi al-'Amal bi al-Rub' al-Tamm",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi Ithbat al-Harakat wa al-Kayfiyat (Motion proof)",
+        "size": 0.2
+      }
+    ]
+  },
+  "qutb-al-din-al-shirazi": {
+    "full-name": "Qutb al-Din Mahmud ibn Mas'ud al-Shirazi",
+    "arabic-short-name": "قطب الدين الشيرازي",
+    "arabic-full-name": "قطب الدين محمود بن مسعود الشيرازي",
+    "died": "710 AH / 1311 CE",
+    "works": [
+      {
+        "title": "Nihayat al-Idrak fi Dirayat al-Aflak",
+        "size": 2
+      },
+      {
+        "title": "Al-Tuhfah al-Shahiyyah",
+        "size": 1
+      },
+      {
+        "title": "Sharh Hikmat al-Ishraq",
+        "size": 3
+      },
+      {
+        "title": "Sharh Kulliyyat al-Qanun",
+        "size": 4
+      },
+      {
+        "title": "Durrat al-Taj li-Ghurrat al-Dibaj",
+        "size": 6
+      },
+      {
+        "title": "Risalah fi al-Haraka",
+        "size": 0.3
+      },
+      {
+        "title": "Fa'altu fa la talum",
+        "size": 0.2
+      },
+      {
+        "title": "Ikhtiyarat-i Muzaffari (Persian, astrology)",
+        "size": 0.5
+      }
+    ]
+  },
+  "kamal-al-din-al-farisi": {
+    "full-name": "Kamal al-Din Abu al-Hasan Muhammad al-Farisi",
+    "arabic-short-name": "الفارسي",
+    "arabic-full-name": "كمال الدين أبو الحسن محمد الفارسي",
+    "died": "718 AH / 1318 CE",
+    "works": [
+      {
+        "title": "Tanqih al-Manazir",
+        "size": 4
+      },
+      {
+        "title": "Asas al-Qawa'id fi Usul al-Fawa'id",
+        "size": 1
+      },
+      {
+        "title": "Risalah fi al-Basar",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Basa'ir fi 'Ilm al-Manazir",
+        "size": 1
+      },
+      {
+        "title": "Sharh Talkhis al-Jabr wa al-Muqabalah",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah fi al-Masa'il al-Handasiyyah (geometric problems)",
+        "size": 0.3
+      }
+    ]
+  },
+  "al-sijzi": {
+    "full-name": "Abu Sa'id Ahmad ibn Muhammad ibn Abd al-Jalil al-Sijzi",
+    "arabic-short-name": "السجزي",
+    "arabic-full-name": "أبو سعيد أحمد بن محمد السجزي",
+    "died": "c. 415 AH / 1024 CE",
+    "works": [
+      {
+        "title": "Risalah fi Tashil al-Subul li-Istikhrij al-Ashkal",
+        "size": 0.3
+      },
+      {
+        "title": "Maqalah fi al-Barakil",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab al-Muqaddimat fi Usul al-Jabr",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi Hay'at al-Aflak",
+        "size": 0.3
+      },
+      {
+        "title": "Maqalah fi Wad' al-Asturlab",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi Kayfiyyat San'at al-Asturlab (Astrolabe construction)",
+        "size": 0.2
+      },
+      {
+        "title": "Maqalah fi Hall Mushkilat al-Handasah",
+        "size": 0.2
+      }
+    ]
+  },
+  "al-marwazi": {
+    "full-name": "Abu Ali Ahmad ibn Muhammad al-Marwazi (al-Khazin)",
+    "arabic-short-name": "المروزي",
+    "arabic-full-name": "أبو علي أحمد بن محمد المروزي",
+    "died": "c. 360 AH / 971 CE",
+    "works": [
+      {
+        "title": "Al-Zij al-Safi",
+        "size": 1
+      },
+      {
+        "title": "Maqalah fi al-Muthallath al-Qa'im",
+        "size": 0.2
+      },
+      {
+        "title": "Sharh al-Majisti",
+        "size": 1
+      },
+      {
+        "title": "Kitab al-Jabr wa al-Muqabalah",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi al-Mutawassitat al-Falakiyyah",
+        "size": 0.2
+      }
+    ]
+  },
+  "rumi": {
+    "full-name": "Jalal al-Din Muhammad Rumi (Mawlana)",
+    "arabic-short-name": "الرومي",
+    "arabic-full-name": "جلال الدين محمد بن محمد الرومي",
+    "died": "672 AH / 1273 CE",
+    "works": [
+      {
+        "title": "Masnavi-yi Ma'navi",
+        "size": 10
+      },
+      {
+        "title": "Divan-i Shams-i Tabrizi",
+        "size": 14
+      },
+      {
+        "title": "Fihi ma Fihi",
+        "size": 1
+      },
+      {
+        "title": "Maktubat",
+        "size": 0.5
+      },
+      {
+        "title": "Majalis-i Sab'ah",
+        "size": 0.5
+      },
+      {
+        "title": "Ruba'iyyat",
+        "size": 1
+      },
+      {
+        "title": "Divan-i Kabir — Ghazaliyyat (individual ghazals, indexed separately)",
+        "size": 5
+      }
+    ]
+  },
+  "ibn-khaldun": {
+    "full-name": "Abd al-Rahman ibn Muhammad ibn Khaldun",
+    "arabic-short-name": "ابن خلدون",
+    "arabic-full-name": "أبو زيد عبد الرحمن بن محمد بن خلدون",
+    "died": "808 AH / 1406 CE",
+    "works": [
+      {
+        "title": "Kitab al-'Ibar wa Diwan al-Mubtada' wa al-Khabar",
+        "size": 14
+      },
+      {
+        "title": "Al-Muqaddimah",
+        "size": 3
+      },
+      {
+        "title": "Al-Ta'rif bi-Ibn Khaldun",
+        "size": 1
+      },
+      {
+        "title": "Lubab al-Muhassal fi Usul al-Din",
+        "size": 0.3
+      },
+      {
+        "title": "Shifa' al-Sa'il li-Tahdhib al-Masa'il",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Rihla",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah fi al-Mantiq (logic treatise, early)",
+        "size": 0.3
+      }
+    ]
+  },
+  "omar-khayyam": {
+    "full-name": "Ghiyath al-Din Abu al-Fath 'Umar ibn Ibrahim al-Khayyam",
+    "arabic-short-name": "الخيام",
+    "arabic-full-name": "غياث الدين أبو الفتح عمر بن إبراهيم الخيام",
+    "died": "c. 517 AH / 1123 CE",
+    "works": [
+      {
+        "title": "Ruba'iyyat",
+        "size": 1
+      },
+      {
+        "title": "Risalah fi al-Barahin 'ala Masa'il al-Jabr wa al-Muqabalah",
+        "size": 0.5
+      },
+      {
+        "title": "Sharh ma Ashkala min Musadarat Kitab Uqlidis",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi al-Kulliyyat al-Wujud",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah Jawab 'an Thalath Masa'il",
+        "size": 0.2
+      },
+      {
+        "title": "Nawruz Namah",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi al-Wujud",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi Sharh ma Ashkala min Musadarat Uqlidis (second treatise)",
+        "size": 0.2
+      }
+    ]
+  },
+  "ibn-battuta": {
+    "full-name": "Abu Abd Allah Muhammad ibn Battuta",
+    "arabic-short-name": "ابن بطوطة",
+    "arabic-full-name": "أبو عبد الله محمد بن بطوطة",
+    "died": "c. 770 AH / 1368 CE",
+    "works": [
+      {
+        "title": "Tuhfat al-Nuzzar fi Ghara'ib al-Amsar wa 'Aja'ib al-Asfar",
+        "size": 4
+      },
+      {
+        "title": "Tuhfat al-Nuzzar (Rihla) — West African section (extracted)",
+        "size": 0.5
+      }
+    ]
+  },
+  "iqbal": {
+    "full-name": "Muhammad Iqbal (Allama Iqbal)",
+    "arabic-short-name": "إقبال",
+    "arabic-full-name": "محمد إقبال",
+    "died": "1938 CE",
+    "works": [
+      {
+        "title": "Asrar-i Khudi",
+        "size": 0.5
+      },
+      {
+        "title": "Rumuz-i Bekhudi",
+        "size": 0.5
+      },
+      {
+        "title": "Payam-i Mashriq",
+        "size": 1
+      },
+      {
+        "title": "Zabur-i 'Ajam",
+        "size": 1
+      },
+      {
+        "title": "Javid Namah",
+        "size": 1
+      },
+      {
+        "title": "Pas Chih Bayad Kard",
+        "size": 0.3
+      },
+      {
+        "title": "Armughan-i Hijaz",
+        "size": 0.5
+      },
+      {
+        "title": "Bang-i Dara",
+        "size": 1
+      },
+      {
+        "title": "Bal-i Jibril",
+        "size": 0.5
+      },
+      {
+        "title": "Zarb-i Kalim",
+        "size": 0.5
+      },
+      {
+        "title": "The Reconstruction of Religious Thought in Islam",
+        "size": 1
+      },
+      {
+        "title": "The Development of Metaphysics in Persia",
+        "size": 1
+      },
+      {
+        "title": "Ilm al-Iqtisad",
+        "size": 0.5
+      },
+      {
+        "title": "Stray Reflections",
+        "size": 0.3
+      },
+      {
+        "title": "Speeches and Statements",
+        "size": 0.5
+      },
+      {
+        "title": "Letters of Iqbal",
+        "size": 1
+      },
+      {
+        "title": "Musafir (Persian, travel poem)",
+        "size": 0.3
+      },
+      {
+        "title": "Israr-i Haqiqi (collected shorter Persian poems)",
+        "size": 0.3
+      }
+    ]
+  },
+  "farid-ud-din-attar": {
+    "full-name": "Farid al-Din Muhammad ibn Ibrahim 'Attar al-Naysaburi",
+    "arabic-short-name": "العطار",
+    "arabic-full-name": "فريد الدين محمد بن إبراهيم العطار النيسابوري",
+    "died": "c. 618 AH / 1221 CE",
+    "works": [
+      {
+        "title": "Mantiq al-Tayr",
+        "size": 1
+      },
+      {
+        "title": "Ilahi Namah",
+        "size": 1
+      },
+      {
+        "title": "Musibat Namah",
+        "size": 1
+      },
+      {
+        "title": "Asrar Namah",
+        "size": 0.5
+      },
+      {
+        "title": "Tadhkirat al-Awliya'",
+        "size": 2
+      },
+      {
+        "title": "Divan-i 'Attar",
+        "size": 3
+      },
+      {
+        "title": "Khusrawnamah",
+        "size": 0.5
+      },
+      {
+        "title": "Bisar Namah",
+        "size": 0.3
+      },
+      {
+        "title": "Ushturnama",
+        "size": 0.3
+      },
+      {
+        "title": "Jawhar al-Dhat",
+        "size": 0.3
+      },
+      {
+        "title": "Haydar Namah",
+        "size": 0.3
+      },
+      {
+        "title": "Pand Namah",
+        "size": 0.2
+      },
+      {
+        "title": "Mukhtarnamah (Persian quatrains)",
+        "size": 0.5
+      },
+      {
+        "title": "Bulbul Namah",
+        "size": 0.2
+      }
+    ]
+  },
+  "nizami-ganjavi": {
+    "full-name": "Jamal al-Din Abu Muhammad Ilyas ibn Yusuf Nizami Ganjavi",
+    "arabic-short-name": "نظامي",
+    "arabic-full-name": "جمال الدين أبو محمد إلياس بن يوسف نظامي گنجوي",
+    "died": "c. 605 AH / 1209 CE",
+    "works": [
+      {
+        "title": "Makhzan al-Asrar",
+        "size": 1
+      },
+      {
+        "title": "Khusraw wa Shirin",
+        "size": 1
+      },
+      {
+        "title": "Layla wa Majnun",
+        "size": 1
+      },
+      {
+        "title": "Haft Paykar",
+        "size": 1
+      },
+      {
+        "title": "Iskandar Namah",
+        "size": 2
+      },
+      {
+        "title": "Divan",
+        "size": 1
+      },
+      {
+        "title": "Divan-i Nizami (lyric poetry, extant portion)",
+        "size": 1
+      }
+    ]
+  },
+  "ferdowsi": {
+    "full-name": "Abu al-Qasim Firdawsi Tusi",
+    "arabic-short-name": "الفردوسي",
+    "arabic-full-name": "أبو القاسم فردوسي طوسي",
+    "died": "c. 411 AH / 1020 CE",
+    "works": [
+      {
+        "title": "Shahnamah",
+        "size": 10
+      }
+    ]
+  },
+  "al-maarri": {
+    "full-name": "Abu al-'Ala' Ahmad ibn Abd Allah al-Ma'arri",
+    "arabic-short-name": "المعري",
+    "arabic-full-name": "أبو العلاء أحمد بن عبد الله المعري",
+    "died": "449 AH / 1057 CE",
+    "works": [
+      {
+        "title": "Saqt al-Zand",
+        "size": 1
+      },
+      {
+        "title": "Luzum ma la Yalzam",
+        "size": 3
+      },
+      {
+        "title": "Risalat al-Ghufran",
+        "size": 1
+      },
+      {
+        "title": "Risalat al-Mala'ikah",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Fusul wa al-Ghayat",
+        "size": 1
+      },
+      {
+        "title": "Diwan al-Ma'arri",
+        "size": 4
+      },
+      {
+        "title": "Al-Shahil wa al-Shaghib",
+        "size": 0.5
+      },
+      {
+        "title": "Tara'if al-Ma'arri",
+        "size": 0.5
+      },
+      {
+        "title": "Correspondence letters",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi al-Bayan 'an Mabahij al-'Uqul (philosophical epistle)",
+        "size": 0.3
+      }
+    ]
+  },
+  "al-jahiz": {
+    "full-name": "Abu Uthman Amr ibn Bahr al-Jahiz",
+    "arabic-short-name": "الجاحظ",
+    "arabic-full-name": "أبو عثمان عمرو بن بحر الجاحظ",
+    "died": "255 AH / 869 CE",
+    "works": [
+      {
+        "title": "Kitab al-Hayawan",
+        "size": 7
+      },
+      {
+        "title": "Al-Bayan wa al-Tabyin",
+        "size": 4
+      },
+      {
+        "title": "Al-Bukhala'",
+        "size": 1
+      },
+      {
+        "title": "Kitab al-'Uthmaniyyah",
+        "size": 1
+      },
+      {
+        "title": "Risalah fi al-Mu'allimin",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi al-Jud wa al-Bukhl",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab Fakhr al-Sudan 'ala al-Bidan",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi al-Qiyan",
+        "size": 0.2
+      },
+      {
+        "title": "Al-Radd 'ala al-Nasara",
+        "size": 0.3
+      },
+      {
+        "title": "Kitab al-Taj fi Akhlaq al-Muluk",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah fi al-'Aql wa al-Ghazal",
+        "size": 0.2
+      },
+      {
+        "title": "Al-Tarbi' wa al-Tadwir",
+        "size": 0.2
+      },
+      {
+        "title": "Kitab Sifat al-Safwah",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi al-Nabidhah",
+        "size": 0.2
+      },
+      {
+        "title": "Al-Mahasin wa al-Addad (On Beauties and Opposites)",
+        "size": 0.5
+      },
+      {
+        "title": "Risalah fi Manaqib al-Turk",
+        "size": 0.3
+      },
+      {
+        "title": "Kitab al-Hayawan — Mukhtasar (abridged version)",
+        "size": 1
+      },
+      {
+        "title": "Risalah fi Madh al-Tujjar",
+        "size": 0.2
+      }
+    ]
+  },
+  "al-hamadani": {
+    "full-name": "Ahmad ibn al-Husayn al-Hamadani (Badi' al-Zaman)",
+    "arabic-short-name": "الهمذاني",
+    "arabic-full-name": "أحمد بن الحسين الهمذاني بديع الزمان",
+    "died": "398 AH / 1008 CE",
+    "works": [
+      {
+        "title": "Maqamat al-Hamadani",
+        "size": 1
+      },
+      {
+        "title": "Rasa'il al-Hamadani",
+        "size": 1
+      },
+      {
+        "title": "Divan al-Hamadani",
+        "size": 1
+      },
+      {
+        "title": "Al-Maqamah al-Mawsiliyyah (individual maqamah)",
+        "size": 0.1
+      }
+    ]
+  },
+  "al-hariri": {
+    "full-name": "Abu Muhammad al-Qasim ibn Ali al-Hariri of Basra",
+    "arabic-short-name": "الحريري",
+    "arabic-full-name": "أبو محمد القاسم بن علي الحريري البصري",
+    "died": "516 AH / 1122 CE",
+    "works": [
+      {
+        "title": "Maqamat al-Hariri",
+        "size": 1
+      },
+      {
+        "title": "Durrat al-Ghawwas fi Awham al-Khawass",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Maqsur wa al-Mamdud",
+        "size": 0.3
+      },
+      {
+        "title": "Mulhat al-I'rab",
+        "size": 0.2
+      },
+      {
+        "title": "Tawshih al-Mulhah",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Maqamah al-Mahaliyyah",
+        "size": 0.1
+      },
+      {
+        "title": "Al-Maqamah al-Siniyyah (additional maqamah)",
+        "size": 0.1
+      }
+    ]
+  },
+  "al-mutanabbi": {
+    "full-name": "Abu al-Tayyib Ahmad ibn al-Husayn al-Mutanabbi",
+    "arabic-short-name": "المتنبي",
+    "arabic-full-name": "أبو الطيب أحمد بن الحسين المتنبي",
+    "died": "354 AH / 965 CE",
+    "works": [
+      {
+        "title": "Divan al-Mutanabbi",
+        "size": 3
+      },
+      {
+        "title": "Sharh Divan al-Mutanabbi — riwayat Ibn Jinn (with commentary)",
+        "size": 2
+      }
+    ]
+  },
+  "ibn-al-muqaffa": {
+    "full-name": "Abu Muhammad Abd Allah ibn al-Muqaffa'",
+    "arabic-short-name": "ابن المقفع",
+    "arabic-full-name": "أبو محمد عبد الله بن المقفع",
+    "died": "c. 142 AH / 759 CE",
+    "works": [
+      {
+        "title": "Kalilah wa Dimnah",
+        "size": 1
+      },
+      {
+        "title": "Al-Adab al-Kabir",
+        "size": 0.3
+      },
+      {
+        "title": "Al-Adab al-Saghir",
+        "size": 0.2
+      },
+      {
+        "title": "Al-Yatimah",
+        "size": 0.2
+      },
+      {
+        "title": "Risalah fi al-Sahabah",
+        "size": 0.2
+      },
+      {
+        "title": "Translation of Aristotle's Categories and Hermeneutics",
+        "size": 0.3
+      },
+      {
+        "title": "Risalah fi Mawani' al-Nufus (On Obstacles of Souls)",
+        "size": 0.2
+      }
+    ]
+  },
+  "al-samarqandi": {
+    "full-name": "Najm al-Din Abu al-Layt al-Samarqandi",
+    "arabic-short-name": "السمرقندي",
+    "arabic-full-name": "نجم الدين أبو الليث السمرقندي",
+    "died": "373 AH / 983 CE",
+    "works": [
+      {
+        "title": "Tanbih al-Ghafilin",
+        "size": 1
+      },
+      {
+        "title": "Bustan al-'Arifin",
+        "size": 0.5
+      },
+      {
+        "title": "Bahr al-'Ulum",
+        "size": 3
+      },
+      {
+        "title": "Sharh al-Fiqh al-Akbar",
+        "size": 0.5
+      },
+      {
+        "title": "Al-Sawad al-A'zam",
+        "size": 0.3
+      },
+      {
+        "title": "Khizanat al-Fiqh",
+        "size": 1
+      },
+      {
+        "title": "Al-Sawad al-A'zam fi al-Kalam (extended creed commentary)",
+        "size": 0.5
+      },
+      {
+        "title": "Sharh al-Ta'wil fi al-Usul",
+        "size": 0.5
+      }
+    ]
+  }
+}
